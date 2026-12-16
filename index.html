@@ -1955,6 +1955,131 @@ if(fin)h+='<div class="card pop" style="text-align:center"><b style="margin:0">'
 [].forEach.call(el.querySelectorAll('[data-c]'),function(b){b.onclick=function(){var c=b.dataset.c;gs.push(c);if(p[1].indexOf(c)>-1)sfx('ding');else{bad++;sfx('eh')}if(won()){sfx('win');P.xp+=(3-bad)*8+5;saveP()}else if(bad>=3)sfx('lose');draw()}});var ag=$('#ag');if(ag)ag.onclick=function(){run()};var mb=$('#mb');if(mb)mb.onclick=menu}draw()}
 function menu(){el.innerHTML='<div class="grid"><button class="card p" id="rn" style="text-align:left"><b style="margin:0">Random puzzle</b><small>'+PH.length+' puzzles</small></button></div>';$('#rn').onclick=function(){run()};addArc(el,'wp',PH.length,function(k){run(PH[k-1])},menu,'Word Puzzle archive')}menu()}});
 // ---------- views ----------
+// Skillion: reverse trivia. Row = accepted names (first is shown) | clues rarest -> most obvious
+var SKB=`ski resorts;skiing towns;places to ski;ski towns|Zermatt,Niseko,Courchevel,Whistler,Aspen
+planets;planets in the solar system|Neptune,Uranus,Mercury,Jupiter,Mars
+pizza toppings;things on pizza|Artichoke,Anchovies,Olives,Mushrooms,Pepperoni
+dog breeds;types of dog;breeds of dog|Vizsla,Basenji,Whippet,Beagle,Labrador
+currencies;money;world currencies|Kwacha,Zloty,Baht,Yen,Dollar
+pasta shapes;types of pasta;kinds of pasta|Orecchiette,Rigatoni,Farfalle,Penne,Spaghetti
+chess pieces|Rook,Bishop,Knight,Queen,King
+Greek gods;Greek goddesses;Greek deities;Olympians|Hestia,Hephaestus,Hermes,Poseidon,Zeus
+gemstones;gems;precious stones;jewels|Tanzanite,Peridot,Topaz,Sapphire,Diamond
+martial arts;fighting styles;combat sports|Capoeira,Krav Maga,Aikido,Judo,Karate
+cheeses;types of cheese|Taleggio,Havarti,Gruyere,Brie,Cheddar
+shades of blue;blue colors;types of blue|Cerulean,Cobalt,Teal,Turquoise,Navy
+capital cities in Europe;European capitals|Vaduz,Ljubljana,Lisbon,Berlin,Paris
+dances;types of dance;dance styles|Mazurka,Foxtrot,Flamenco,Tango,Salsa
+big cats;wild cats;felines|Caracal,Ocelot,Cheetah,Tiger,Lion
+musical instruments;instruments|Theremin,Oboe,Cello,Drums,Guitar
+NFL teams;football teams|Jaguars,Titans,Ravens,Packers,Cowboys
+clouds;types of cloud;cloud types|Lenticular,Nimbostratus,Cirrus,Stratus,Cumulus
+coffee drinks;types of coffee|Cortado,Affogato,Macchiato,Cappuccino,Latte
+sharks;shark species;types of shark|Wobbegong,Mako,Bull,Hammerhead,Great white
+US presidents;American presidents;presidents|Fillmore,Coolidge,Truman,Lincoln,Washington
+breads;types of bread|Pumpernickel,Focaccia,Ciabatta,Sourdough,Baguette
+rivers;famous rivers;long rivers|Zambezi,Danube,Yangtze,Amazon,Nile
+birds that cannot fly;flightless birds|Takahe,Cassowary,Kiwi,Emu,Penguin
+Olympic sports;Olympics events;summer sports|Modern pentathlon,Dressage,Fencing,Gymnastics,Swimming
+car brands;car makers;car companies|Koenigsegg,Skoda,Mazda,Honda,Toyota
+trees;types of tree|Baobab,Sycamore,Willow,Pine,Oak
+spices;seasonings|Sumac,Cardamom,Turmeric,Paprika,Cinnamon
+card games|Canasta,Cribbage,Rummy,Blackjack,Poker
+Shakespeare plays;plays by Shakespeare|Cymbeline,Coriolanus,Othello,Macbeth,Romeo and Juliet
+deserts|Namib,Atacama,Mojave,Gobi,Sahara
+board games;tabletop games|Carcassonne,Backgammon,Cluedo,Scrabble,Monopoly
+flowers;types of flower|Ranunculus,Peony,Orchid,Tulip,Rose
+NBA teams;basketball teams|Grizzlies,Pacers,Bucks,Celtics,Lakers
+sushi;types of sushi;Japanese dishes|Uni,Unagi,Temaki,Nigiri,California roll
+islands;famous islands|Socotra,Madeira,Sicily,Bali,Hawaii
+dinosaurs|Ankylosaurus,Diplodocus,Stegosaurus,Triceratops,T rex
+mountains;famous mountains;mountain peaks|Annapurna,Denali,Matterhorn,Kilimanjaro,Everest
+chemical elements;elements;periodic table|Molybdenum,Argon,Titanium,Helium,Oxygen
+fabrics;materials for clothes;textiles|Tweed,Chiffon,Velvet,Denim,Cotton
+whales;types of whale|Bowhead,Narwhal,Beluga,Humpback,Blue
+cocktails;mixed drinks|Sazerac,Negroni,Daiquiri,Mojito,Margarita
+tennis terms;words used in tennis|Let,Volley,Deuce,Ace,Love
+fairy tales;childrens fairy tales|The Goose Girl,Rumpelstiltskin,Rapunzel,Snow White,Cinderella
+Egyptian gods;gods of ancient Egypt|Sobek,Thoth,Horus,Anubis,Ra
+soccer positions;football positions|Sweeper,Winger,Midfielder,Defender,Goalkeeper
+nuts;types of nut|Brazil nut,Macadamia,Pecan,Cashew,Almond
+monkeys and apes;primates|Tamarin,Mandrill,Gibbon,Orangutan,Gorilla
+African countries;countries in Africa|Eritrea,Botswana,Senegal,Kenya,Egypt
+shapes;geometric shapes;polygons|Rhombus,Trapezoid,Hexagon,Triangle,Square
+fonts;typefaces|Garamond,Futura,Verdana,Helvetica,Times New Roman
+herbs;cooking herbs|Lovage,Tarragon,Thyme,Parsley,Basil
+poker hands;hands in poker|High card,Two pair,Straight,Full house,Royal flush
+space agencies|CNSA,ISRO,JAXA,ESA,NASA
+baseball terms;words used in baseball|Balk,Bunt,Shortstop,Strikeout,Home run
+spiders;types of spider|Huntsman,Orb weaver,Wolf spider,Tarantula,Black widow
+video game consoles;gaming consoles|Vectrex,Dreamcast,GameCube,Xbox,PlayStation
+apple varieties;types of apple|Braeburn,Jonagold,Honeycrisp,Gala,Granny Smith
+Italian cities;cities in Italy|Perugia,Bologna,Florence,Venice,Rome
+snakes;types of snake|Taipan,Boomslang,Anaconda,Python,Cobra
+mythical creatures;legendary creatures;mythical beasts|Basilisk,Griffin,Phoenix,Mermaid,Dragon
+swimming strokes|Sidestroke,Butterfly,Backstroke,Breaststroke,Freestyle
+boats;ships;watercraft|Coracle,Catamaran,Gondola,Kayak,Canoe
+winter sports|Skeleton,Luge,Curling,Snowboarding,Skiing
+bones;bones in the body|Stapes,Scapula,Patella,Femur,Skull
+Japanese words used in English;Japanese words|Tsundoku,Bonsai,Origami,Karaoke,Sushi
+berries;types of berry|Cloudberry,Gooseberry,Cranberry,Blueberry,Strawberry
+insects;bugs|Lacewing,Earwig,Mantis,Beetle,Ant
+NHL teams;hockey teams|Predators,Sabres,Canucks,Bruins,Maple Leafs
+art movements;art styles|Fauvism,Dadaism,Cubism,Surrealism,Impressionism
+punctuation marks;punctuation|Interrobang,Ellipsis,Semicolon,Comma,Full stop
+camping gear;things for camping|Mallet,Groundsheet,Lantern,Sleeping bag,Tent
+MLB teams;baseball teams|Marlins,Mariners,Astros,Red Sox,Yankees
+volcanoes;famous volcanoes|Cotopaxi,Stromboli,Krakatoa,Etna,Vesuvius
+hats;types of hat|Ushanka,Fez,Fedora,Beanie,Baseball cap
+soups;types of soup|Vichyssoise,Borscht,Gazpacho,Minestrone,Tomato
+world wonders;wonders of the world|Chichen Itza,Christ the Redeemer,Petra,Taj Mahal,Great Wall of China
+knots;types of knot|Sheepshank,Clove hitch,Bowline,Reef knot,Slip knot
+phobias;fears|Trypophobia,Glossophobia,Agoraphobia,Claustrophobia,Arachnophobia
+South American countries;countries in South America|Suriname,Uruguay,Bolivia,Argentina,Brazil
+kitchen tools;kitchen utensils|Mandoline,Zester,Colander,Whisk,Spatula
+birds of prey;raptors|Merlin,Osprey,Condor,Falcon,Eagle
+Disney princesses|Merida,Tiana,Mulan,Ariel,Cinderella
+famous painters;artists;painters|Vermeer,Caravaggio,Monet,Van Gogh,Picasso
+composers;classical composers|Sibelius,Dvorak,Vivaldi,Beethoven,Mozart
+fish;types of fish|Barramundi,Halibut,Trout,Tuna,Salmon
+US states;American states|Delaware,Nebraska,Oregon,Texas,California
+moons;moons in the solar system|Phobos,Callisto,Europa,Titan,The Moon
+vehicles with wheels;wheeled vehicles|Penny farthing,Rickshaw,Tractor,Bicycle,Car
+garden tools;gardening tools|Dibber,Secateurs,Trowel,Rake,Shovel
+dog commands;dog tricks|Heel,Fetch,Roll over,Stay,Sit
+tennis grand slam cities and venues;tennis venues;tennis grand slams|Melbourne Park,Flushing Meadows,Roland Garros,US Open,Wimbledon
+Mexican food;Mexican dishes|Pozole,Tamale,Quesadilla,Burrito,Taco
+famous bridges;bridges|Rialto,Ponte Vecchio,Brooklyn,Tower,Golden Gate
+rodents|Agouti,Capybara,Chinchilla,Hamster,Mouse
+programming languages;coding languages|Haskell,Rust,Ruby,Java,Python
+wizards;fictional wizards;famous wizards|Radagast,Saruman,Merlin,Gandalf,Harry Potter
+footwear;types of shoe;shoes|Espadrille,Brogue,Loafer,Sandal,Sneaker
+weather;types of weather|Graupel,Sleet,Hail,Snow,Rain
+desserts;sweet dishes|Clafoutis,Baklava,Tiramisu,Cheesecake,Ice cream
+world religions;religions|Jainism,Sikhism,Judaism,Buddhism,Christianity
+keyboard keys;keys on a keyboard|Scroll lock,Caps lock,Backspace,Shift,Enter
+zodiac signs;star signs;astrology signs|Aquarius,Capricorn,Sagittarius,Scorpio,Leo
+British cities;cities in the UK;cities in England|Carlisle,Norwich,York,Manchester,London
+owls;types of owl|Boobook,Tawny,Great horned,Snowy,Barn`;
+var SKP=SKB.split('\n').map(function(l){var a=l.split('|');return{al:a[0].split(';'),c:a[1].split(',')}});
+function skN(v){return v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim().split(' ').filter(function(w){return!/^(a|an|the|of|in|to|that|are|for|and|famous|types?|kinds?|names?|list)$/.test(w)}).map(function(w){return w.replace(/ies$/,'y').replace(/(ch|sh|x)es$/,'$1').replace(/s$/,'')}).sort().join(' ')}
+function skOk(v,al){var n=skN(v);return!!n&&al.some(function(a){var t=skN(a);return n===t||(t.length>4&&lev(n,t)<=(t.length>9?2:1))})}
+register({id:'skillion',title:'Skillion',dept:'daily',emoji:'💎',c:['#1b1f3b','#eab308'],blurb:'Reverse trivia: see the answers, name the prompt.',how:'Each clue is a real answer to a hidden prompt, from rarest (gold) to most obvious (white). Name the prompt in 25 seconds. 7 prompts, worth 100, 100, 150, 150, 200, 200 and 300 points, times 2× (instant) down to 1× (buzzer). Wrong guesses only cost time. A perfect day is 2,400.',
+mount:function(el){var sv=S.get('skl',{best:0,d:null}),BASE=[100,100,150,150,200,200,300],SHOW=[[0,1,2,3,4],[0,1,2,3,4],[0,1,2,3],[0,1,2,3],[1,2,3],[1,2,3],[0,4]],TIER=[['One in a Skillion','#eab308','#1b1f3b'],['Deep Powder','#7c3aed','#fff'],['Rare','#dc2626','#fff'],['Ski Schooler','#2563eb','#fff'],['Bunny Hill','#fff','#1b1f3b']],perm=shuf(SKP,rng(seed('skillion-arc')));
+function tot(g){return g.res.reduce(function(a,b){return a+b},0)}
+function menu(){stopTimer();var t=today(),d=sv.d&&sv.d.date===t?sv.d:null,done=d&&d.res.length>=7;el.innerHTML='<div class="card"><b style="margin:0">Today’s Skillion</b><p class="mut">'+(done?'Done! You scored <b>'+tot(d)+'</b> / 2400':d?'In progress: '+d.res.length+'/7':'7 prompts, 25 seconds each.')+'</p><button class="p" id="go">'+(done?'See results':d?'Continue':'Play today')+'</button></div><p class="mut">Best: '+sv.best+'</p>';
+$('#go').onclick=function(){if(!sv.d||sv.d.date!==today()){sv.d={date:today(),res:[],t0:0};S.set('skl',sv)}play(shuf(SKP,rng(seed('skillion:'+sv.d.date))).slice(0,7),0,sv.d)};
+addArc(el,'sk',15,function(k){play(perm.slice((k-1)*7,k*7),k,{res:[],t0:0})},menu,'Skillion archive')}
+function clues(p,list){return list.map(function(j){var t=TIER[j];return'<div style="background:'+t[1]+';color:'+t[2]+';border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:6px 0;display:flex;justify-content:space-between;align-items:center;gap:8px"><b style="margin:0">'+p.c[j]+'</b><span style="font-size:12px">'+t[0]+'</span></div>'}).join('')}
+function play(qs,k,g){var i=g.res.length;if(i>=7)return end(qs,k,g);var p=qs[i],done=false;if(!g.t0){g.t0=Date.now();if(!k)S.set('skl',sv)}var left=Math.max(0,25-(Date.now()-g.t0)/1000);
+el.innerHTML='<div class="mut" style="display:flex;justify-content:space-between"><span>Run '+(i+1)+'/7'+(k?' · #'+k:'')+' · '+BASE[i]+' pts</span><span>Score <b>'+tot(g)+'</b></span></div><div class="bar" style="margin:8px 0"><i id="tb"></i></div>'+clues(p,SHOW[i])+'<p><input id="gi" autocomplete="off" autocorrect="off" placeholder="Name the prompt" aria-label="Name the prompt"></p><button class="p" id="gs">Guess</button> <span class="mut" id="msg" role="status"></span>';
+function finish(pts){if(done)return;done=true;stopTimer();g.res.push(pts);g.t0=0;if(!k)S.set('skl',sv);sfx(pts?'ding':'lose');el.innerHTML='<div class="card pop" style="text-align:center"><p class="mut">'+(pts?'You got it':'Time’s up. The prompt was')+'</p><div class="big">'+p.al[0]+'</div><p>+'+pts+' points</p></div>'+clues(p,[0,1,2,3,4])+'<p><button class="p" id="nx">'+(i>=6?'See results':'Next run')+'</button></p>';$('#nx').onclick=function(){play(qs,k,g)}}
+function go(){if(done)return;var v=$('#gi').value;if(!v.trim())return;var f=1-(Date.now()-g.t0)/25000;if(f<=0)return finish(0);if(skOk(v,p.al))return finish(Math.round(BASE[i]*(1+f)));sfx('eh');$('#msg').textContent='Not quite, keep going';$('#gi').select()}
+$('#gs').onclick=go;$('#gi').onkeydown=function(e){if(e.key==='Enter')go()};$('#gi').focus();
+if(left<=0)return finish(0);startTimer(left,function(fr){var b=$('#tb');if(b)b.style.width=(fr*left/25*100)+'%'},function(){finish(0)})}
+function end(qs,k,g){var sc=tot(g);if(!g.paid){g.paid=true;P.xp+=Math.round(sc/(k?100:40));saveP();if(!k){if(sc>sv.best)sv.best=sc;S.set('skl',sv)}sfx('win')}
+el.innerHTML='<div class="card pop" style="text-align:center"><p class="mut">'+(k?'Archive #'+k:'Today’s Skillion')+'</p><div class="big">'+sc+' / 2400</div></div>'+qs.map(function(p,i){return'<div class="card" style="margin:6px 0;padding:8px 12px">'+p.al[0]+' <b style="float:right;margin:0">'+g.res[i]+'</b></div>'}).join('')+'<p><button class="s" id="bk">Back</button></p>';$('#bk').onclick=menu}
+menu()}});
 var CHESS='https://fphs-chess-three.vercel.app';
 function nav(r){var h='<h1>MIEVERSE</h1><a href="#home" class="'+(r==='home'?'on':'')+'">🏠 Home</a>';DEPTS.forEach(function(d){h+='<a href="#dept-'+d[0]+'" class="'+(r==='dept-'+d[0]?'on':'')+'">'+d[2]+' '+d[1]+'</a>'});
 h+='<a href="'+CHESS+'" target="_blank" rel="noopener noreferrer">♞ FPHS Chess ↗</a><a href="#profile" class="'+(r==='profile'?'on':'')+'">👤 Profile &amp; settings</a><button class="l hide" id="tg" style="margin-top:8px">🌓 Toggle theme</button>';$('#nav').innerHTML=h;$('#tg').onclick=function(){var dark=document.documentElement.getAttribute('data-theme')==='dark'||(!P.theme&&matchMedia('(prefers-color-scheme:dark)').matches);P.theme=dark?'light':'dark';saveP();applyTheme()}}
