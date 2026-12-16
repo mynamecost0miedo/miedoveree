@@ -2080,6 +2080,75 @@ if(left<=0)return finish(0);startTimer(left,function(fr){var b=$('#tb');if(b)b.s
 function end(qs,k,g){var sc=tot(g);if(!g.paid){g.paid=true;P.xp+=Math.round(sc/(k?100:40));saveP();if(!k){if(sc>sv.best)sv.best=sc;S.set('skl',sv)}sfx('win')}
 el.innerHTML='<div class="card pop" style="text-align:center"><p class="mut">'+(k?'Archive #'+k:'Today’s Skillion')+'</p><div class="big">'+sc+' / 2400</div></div>'+qs.map(function(p,i){return'<div class="card" style="margin:6px 0;padding:8px 12px">'+p.al[0]+' <b style="float:right;margin:0">'+g.res[i]+'</b></div>'}).join('')+'<p><button class="s" id="bk">Back</button></p>';$('#bk').onclick=menu}
 menu()}});
+// Name All 196 Countries. "Name=alias=alias;" per continent
+var NACDB=[['Africa','Algeria;Angola;Benin;Botswana;Burkina Faso;Burundi;Cabo Verde=Cape Verde;Cameroon;Central African Republic=CAR;Chad;Comoros;Côte d’Ivoire=Ivory Coast;Democratic Republic of the Congo=DRC=DR Congo;Djibouti;Egypt;Equatorial Guinea;Eritrea;Eswatini=Swaziland;Ethiopia;Gabon;Gambia=The Gambia;Ghana;Guinea;Guinea-Bissau;Kenya;Lesotho;Liberia;Libya;Madagascar;Malawi;Mali;Mauritania;Mauritius;Morocco;Mozambique;Namibia;Niger;Nigeria;Republic of the Congo=Congo;Rwanda;São Tomé and Príncipe;Senegal;Seychelles;Sierra Leone;Somalia;South Africa;South Sudan;Sudan;Tanzania;Togo;Tunisia;Uganda;Zambia;Zimbabwe'],
+['Asia','Afghanistan;Armenia;Azerbaijan;Bahrain;Bangladesh;Bhutan;Brunei;Cambodia;China=PRC;Georgia;India;Indonesia;Iran;Iraq;Israel;Japan;Jordan;Kazakhstan;Kuwait;Kyrgyzstan;Laos;Lebanon;Malaysia;Maldives;Mongolia;Myanmar=Burma;Nepal;North Korea=DPRK;Oman;Pakistan;Philippines;Qatar;Saudi Arabia=KSA;Singapore;South Korea=ROK;Sri Lanka;Syria;Taiwan=ROC;Tajikistan;Thailand;Timor-Leste=East Timor;Turkey=Türkiye;Turkmenistan;United Arab Emirates=UAE;Uzbekistan;Vietnam;Yemen'],
+['Europe','Albania;Andorra;Austria;Belarus;Belgium;Bosnia and Herzegovina=Bosnia;Bulgaria;Croatia;Cyprus;Czechia=Czech Republic;Denmark;Estonia;Finland;France;Germany;Greece;Hungary;Iceland;Ireland;Italy;Kosovo;Latvia;Liechtenstein;Lithuania;Luxembourg;Malta;Moldova;Monaco;Montenegro;Netherlands=Holland;North Macedonia=FYROM=Macedonia;Norway;Poland;Portugal;Romania;Russia;San Marino;Serbia;Slovakia;Slovenia;Spain;Sweden;Switzerland;Ukraine;United Kingdom=UK;Vatican City=Vatican=Holy See'],
+['North America','Antigua and Barbuda;Bahamas=The Bahamas;Barbados;Belize;Canada;Costa Rica;Cuba;Dominica;Dominican Republic=DR;El Salvador;Grenada;Guatemala;Haiti;Honduras;Jamaica;Mexico;Nicaragua;Panama;Saint Kitts and Nevis;Saint Lucia;Saint Vincent and the Grenadines;Trinidad and Tobago;United States=USA=United States of America'],
+['South America','Argentina;Bolivia;Brazil;Chile;Colombia;Ecuador;Guyana;Paraguay;Peru;Suriname;Uruguay;Venezuela'],
+['Oceania','Australia;Federated States of Micronesia=FAM=Micronesia;Fiji;Kiribati;Marshall Islands;Nauru;New Zealand=NZ;Palau;Papua New Guinea=PNG;Samoa;Solomon Islands;Tonga;Tuvalu;Vanuatu']];
+function nacN(v){return String(v).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/\bst\b\.?/g,'saint').replace(/[^a-z]/g,'')}
+var NAC=[],NACMAP={};NACDB.forEach(function(g,ci){g[1].split(';').forEach(function(s){var a=s.split('='),i=NAC.length;NAC.push({n:a[0],c:ci});a.forEach(function(x){NACMAP[nacN(x)]=i})})});
+// wildcard rules, kept apart so they only ever match their own country
+var NACWILD=[['Kazakhstan',/^(kaz|khaz)[a-z]*stan$/],['Kyrgyzstan',/^(kyrg|kirg)[a-z]*stan$/],['Liechtenstein',/^l[eichtn]*(ch|hc)[eichtn]*st[ei]+n$/],['Vanuatu',/^van[au]+tu$/],['Tajikistan',/^taj[a-z]*stan$/],['Uzbekistan',/^uzb[a-z]*stan$/]];
+function nacFind(v){var n=nacN(v);if(!n)return-1;if(NACMAP.hasOwnProperty(n))return NACMAP[n];for(var k=0;k<NACWILD.length;k++)if(NACWILD[k][1].test(n))return NACMAP[nacN(NACWILD[k][0])];return-1}
+register({id:'name196',title:'Name All 196 Countries',dept:'daily',emoji:'🗺️',c:['#0f766e','#2b8cff'],blurb:'Geography quiz: every country from memory in 15 minutes. No map.',how:'Press Start and type. Answers count as soon as they are spelled, no Enter needed. A name that begins a longer one (Niger, Dominica, UK) counts straight away too; then type the longer one in full. 193 UN members plus Kosovo, Taiwan and Vatican City; Palestine is not in this list convention.',
+mount:function(el){var LIM=900000,main=$('#main'),godOK=false,tick=0,wait=0,got={},G=null,show=true;
+var R=S.get('nac:rec',{best:0,fast:0,games:0,cont:[0,0,0,0,0,0],ach:{}}),TOT=NACDB.map(function(g){return g[1].split(';').length});
+main.style.maxWidth='1250px';
+function save(){if(G&&!G.over){G.left=left();G.got=Object.keys(got).map(Number);S.set('nac:run',G)}}
+function halt(){clearInterval(tick);clearTimeout(wait)}
+onLeave(function(){if(G&&!G.over&&G.on)pause();halt();main.style.maxWidth=''});
+function left(){return G.on&&!G.practice?Math.max(0,G.end-Date.now()):G.left}
+function used(){return G.practice?G.spent+(G.on?Date.now()-G.since:0):LIM+G.added-left()}
+function mmss(ms){var s=Math.ceil(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function n(){return Object.keys(got).length}
+function cn(ci){return Object.keys(got).filter(function(i){return NAC[i].c===ci}).length}
+function menu(){halt();G=null;var sv=S.get('nac:run',null);
+el.innerHTML='<div class="card" style="text-align:center;padding:20px"><div class="big">15:00</div><p class="mut">Name all 196 countries.</p><button class="p" id="st">'+(sv?'New game':'Start')+'</button> <button class="s" id="pr">Practice (no timer)</button>'+(sv?' <button class="p" id="rs">Resume ('+sv.got.length+'/196)</button>':'')+'</div><div class="card" style="margin-top:10px"><b style="margin:0">Personal records</b><p class="mut">Best: '+R.best+'/196 · Fastest 196: '+(R.fast?mmss(R.fast):'–')+' · Games: '+R.games+'<br>'+NACDB.map(function(g,i){return g[0]+' '+R.cont[i]+'/'+TOT[i]}).join(' · ')+'<br>Badges: '+(Object.keys(R.ach).join(', ')||'none yet')+'</p></div>';
+var armed=false;$('#st').onclick=function(){if(sv&&!armed){armed=true;this.textContent='Tap again to erase saved game';return}begin(false)};$('#pr').onclick=function(){if(sv&&!armed){armed=true;this.textContent='Tap again to erase saved game';return}begin(true)};
+if(sv)$('#rs').onclick=function(){G=sv;G.on=false;got={};sv.got.forEach(function(i){got[i]=1});board();pause()}}
+function begin(practice){got={};show=true;S.set('nac:run',null);G={practice:practice,on:false,over:false,left:LIM,added:0,spent:0,since:0,end:0,god:false};board();resume()}
+function board(){el.innerHTML='<style>.nac-top{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0}.nac-row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.nac-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}@media(min-width:700px){.nac-cols{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(min-width:1100px){.nac-cols{grid-template-columns:repeat(6,minmax(0,1fr))}}.nac-c{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:6px}.nac-c div{font-size:13px;line-height:1.25;min-height:21px;border-bottom:1px solid var(--line);padding:2px 4px;overflow-wrap:anywhere}.nac-c div.ok{background:#10b98133!important;font-weight:700}</style>'+
+'<div class="nac-top"><div class="nac-row" style="justify-content:space-between"><span class="big" id="tm"></span><b id="sc" aria-live="polite"></b></div><div class="nac-row"><input id="in" style="flex:1;min-width:140px;width:auto" placeholder="Type a country" aria-label="Country name" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"><button class="p" id="pa">Pause</button><button class="s" id="hi">Hint</button><button class="s" id="gu">Give up</button><button class="s" id="re">Restart</button></div><p class="mut" id="ms" role="status" style="margin:4px 0;min-height:20px"></p></div>'+
+'<div id="end"></div><div id="ov" class="card" style="display:none;text-align:center;margin-bottom:8px"><div class="big">PAUSED</div></div><div class="nac-cols">'+NACDB.map(function(g,ci){return'<div class="nac-c"><b style="margin:0;font-size:14px">'+g[0]+'</b><small id="ct'+ci+'" style="display:block"></small>'+NAC.map(function(x,i){return{x:x,i:i}}).filter(function(o){return o.x.c===ci}).sort(function(a,b){return a.x.n.localeCompare(b.x.n)}).map(function(o){return'<div id="n'+o.i+'"></div>'}).join('')+'</div>'}).join('')+'</div>'+
+'<details style="margin-top:10px"><summary>God mode (testing)</summary><input id="gpw" type="password" placeholder="Password" aria-label="God mode password"><button class="s" id="gok">Unlock</button><div id="gb" style="display:none"><button class="s" data-g="stop">Stop timer</button> <button class="s" data-g="add">+5 minutes</button> <button class="s" data-g="one">Reveal one</button> <button class="s" data-g="all">Complete game</button></div></details>';
+Object.keys(got).forEach(fill);
+$('#in').oninput=function(){check(false)};$('#in').onkeydown=function(e){if(e.key==='Enter')check(true)};
+$('#pa').onclick=function(){G.on?pause():resume()};
+$('#hi').onclick=function(){var m=miss();if(G.over||!m.length)return;var x=NAC[m[Math.floor(Math.random()*m.length)]];say('Hint: '+NACDB[x.c][0]+', starts with “'+x.n[0]+'”, '+x.n.replace(/[^A-Za-zÀ-ÿ]/g,'').length+' letters');$('#in').focus()};
+var ga=false,ra=false;$('#gu').onclick=function(){if(!ga){ga=true;this.textContent='Sure?';return}finish()};
+$('#re').onclick=function(){if(!G.over&&!ra){ra=true;this.textContent='Sure?';return}halt();S.set('nac:run',null);menu()};
+$('#gok').onclick=function(){if($('#gpw').value==='GODMODE'){godOK=true;$('#gb').style.display='block'}else say('Wrong password.')};
+[].forEach.call(el.querySelectorAll('[data-g]'),function(b){b.onclick=function(){if(!godOK||G.over)return;var a=b.dataset.g;G.god=true;
+if(a==='stop'){if(!G.practice){G.spent=used();G.left=left();G.practice=true;G.since=Date.now()}say('Timer stopped.')}
+if(a==='add'){G.added+=3e5;G.end+=3e5;G.left+=3e5}
+if(a==='one'&&miss().length)add(miss()[0]);
+if(a==='all'){miss().forEach(function(i){got[i]=1;fill(i)});finish()}
+if(!G.over){draw();save()}}})}
+function miss(){return NAC.map(function(x,i){return i}).filter(function(i){return!got[i]})}
+function say(t){$('#ms').textContent=t}
+function fill(i){var d=$('#n'+i);d.textContent=NAC[i].n;d.className='ok'}
+function draw(){if(!$('#tm'))return;$('#tm').textContent=G.practice?'Practice':mmss(left());$('#sc').textContent=n()+'/196 · '+Math.floor(n()/1.96)+'%';TOT.forEach(function(t,i){$('#ct'+i).textContent=cn(i)+'/'+t+' · '+Math.floor(cn(i)/t*100)+'%'})}
+function run(){halt();var last=0;tick=setInterval(function(){draw();if(!G.practice&&left()<=0)finish();else if(Date.now()-last>2000){last=Date.now();save()}},200)}
+function resume(){if(G.over)return;G.on=true;G.end=Date.now()+G.left;G.since=Date.now();$('#in').disabled=false;$('#in').focus();$('#ov').style.display='none';$('#pa').textContent='Pause';draw();run();save()}
+function pause(){if(G.on){G.left=left();if(G.practice)G.spent=used();G.on=false}halt();$('#in').disabled=true;$('#in').value='';$('#ov').style.display='block';$('#pa').textContent='Resume';draw();save()}
+function add(i){got[i]=1;fill(i);sfx('ding');say('✓ '+NAC[i].n);draw();if(n()===196)finish();else save()}
+function check(now){clearTimeout(wait);if(!G.on||G.over)return;if(!G.practice&&left()<=0)return finish();var inp=$('#in'),v=nacN(inp.value),i=nacFind(v);if(i<0)return;
+if(got[i]){if(now){inp.value='';say('Already found: '+NAC[i].n)}return}
+function take(){inp.value='';add(i);if(!G.over)inp.focus()}
+take()}
+function finish(){if(G.over)return;var time=used(),sc=n();G.left=left();G.over=true;G.on=false;halt();S.set('nac:run',null);
+var counts=!G.god&&!G.practice;
+if(counts){R.games++;R.best=Math.max(R.best,sc);if(sc===196&&(!R.fast||time<R.fast))R.fast=time;TOT.forEach(function(t,i){R.cont[i]=Math.max(R.cont[i],cn(i));if(cn(i)===t)R.ach[NACDB[i][0]+' complete']=1});[50,100,150,196].forEach(function(m){if(sc>=m)R.ach[m+' club']=1});S.set('nac:rec',R);P.xp+=Math.round(sc/2);saveP()}
+sfx(sc===196?'win':'lose');$('#in').disabled=true;$('#ov').style.display='none';$('#pa').disabled=$('#hi').disabled=$('#gu').disabled=true;$('#re').textContent='Play again';draw();
+if(!G.practice)$('#tm').textContent=mmss(G.left);
+var share='MIEVERSE Name All 196'+(G.practice?' (practice)':'')+(G.god?' (god mode)':'')+'\n'+sc+'/196 ('+Math.floor(sc/1.96)+'%) in '+mmss(time)+'\n'+NACDB.map(function(g,i){var f=Math.round(cn(i)/TOT[i]*5);return'🟩'.repeat(f)+'⬜'.repeat(5-f)+' '+g[0]+' '+cn(i)+'/'+TOT[i]}).join('\n');
+$('#end').innerHTML='<div class="card pop" style="text-align:center;margin-bottom:8px"><div class="big">'+sc+'/196</div><p>'+Math.floor(sc/1.96)+'% · Time used '+mmss(time)+' · Missed '+(196-sc)+'<br><span class="mut">Personal best '+R.best+'/196'+(counts?'':' · this run doesn’t count toward records')+'</span></p><pre id="sh" style="white-space:pre-wrap">'+share+'</pre><p><button class="p" id="ag">Play again</button> <button class="s" id="cp">Copy result</button> <button class="s" id="rv">Hide missed</button></p></div>';
+show=true;reveal();$('#ag').onclick=menu;$('#rv').onclick=function(){show=!show;this.textContent=show?'Hide missed':'Reveal missed';reveal()};
+$('#cp').onclick=function(){var b=this;try{navigator.clipboard.writeText(share).then(function(){b.textContent='Copied'},function(){b.textContent='Select the text to copy'})}catch(e){b.textContent='Select the text to copy'}}}
+function reveal(){miss().forEach(function(i){var d=$('#n'+i);d.className='no';d.textContent=show?NAC[i].n:''})}
+menu()}});
 var CHESS='https://fphs-chess-three.vercel.app';
 function nav(r){var h='<h1>MIEVERSE</h1><a href="#home" class="'+(r==='home'?'on':'')+'">🏠 Home</a>';DEPTS.forEach(function(d){h+='<a href="#dept-'+d[0]+'" class="'+(r==='dept-'+d[0]?'on':'')+'">'+d[2]+' '+d[1]+'</a>'});
 h+='<a href="'+CHESS+'" target="_blank" rel="noopener noreferrer">♞ FPHS Chess ↗</a><a href="#profile" class="'+(r==='profile'?'on':'')+'">👤 Profile &amp; settings</a><button class="l hide" id="tg" style="margin-top:8px">🌓 Toggle theme</button>';$('#nav').innerHTML=h;$('#tg').onclick=function(){var dark=document.documentElement.getAttribute('data-theme')==='dark'||(!P.theme&&matchMedia('(prefers-color-scheme:dark)').matches);P.theme=dark?'light':'dark';saveP();applyTheme()}}
