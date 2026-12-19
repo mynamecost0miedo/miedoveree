@@ -744,44 +744,85 @@ Name a reason people go to the mall|Shop:44:shop,shopping|Eat:20:eat,food court|
 Name something you do while waiting for food to cook|Watch TV:24:tv,watch tv|Set the table:20:set the table,table|Check phone:18:phone|Clean:16:clean,dishes|Stir:12:stir|Drink:10:drink
 Name something you leave on the porch|Package:34:package,packages|Shoes:20:shoes|Mat:14:mat,welcome mat|Plants:12:plants|Chair:10:chair,rocking chair|Pumpkin:10:pumpkin`;
 register({id:'feud',title:'Survey Showdown',dept:'game-shows',emoji:'📊',c:['#2b8cff','#5b3df5'],blurb:'Family Feud-style: guess the top survey answers.',how:'Each game has 5 to 8 survey questions. Type the most popular answers. Three strikes ends the round. Points are the survey scores of answers you find. Typos are autocorrected. Two-team mode plays like the real show: each round starts with a face-off (one player per team, no buzzer; the higher answer wins and chooses to play or pass). The playing team gets three strikes, then the other team gets one chance to steal the whole bank. The last round is worth double. The winning team then plays Fast Money: Player 1 has 20 seconds for 5 questions, Player 2 gets 25 seconds on the same 5 and cannot repeat Player 1’s answers. Reach 200 to win. The archive has fixed solo games (#1 to #40) to share with friends. Surveys are made-up samples for fun.',
-mount:function(el){var SV=('Name something you take to the beach|Towel:30:towel|Sunscreen:25:sunscreen,sunblock,lotion|Umbrella:15:umbrella,parasol|Sunglasses:12:sunglasses,shades|Water:10:water,drink,drinks|Snacks:8:snacks,food,chips\nName a popular pizza topping|Pepperoni:38:pepperoni|Cheese:18:cheese|Mushrooms:16:mushroom,mushrooms|Sausage:14:sausage|Onions:8:onion,onions|Pineapple:6:pineapple\nName something you do first thing in the morning|Brush teeth:32:brush teeth,brush,teeth|Check phone:24:phone,check phone|Shower:20:shower|Make coffee:14:coffee|Use the bathroom:10:bathroom,toilet\nName a pet people keep|Dog:45:dog,puppy|Cat:35:cat,kitten|Fish:10:fish|Bird:6:bird,parrot|Hamster:4:hamster\nName a school subject|Math:34:math,maths|Science:24:science|English:18:english|History:14:history|Art:10:art\nName something found in a kitchen|Fridge:30:fridge,refrigerator|Stove:26:stove,cooker|Sink:18:sink|Microwave:14:microwave|Oven:12:oven\nName something people do at a birthday party|Eat cake:35:cake,eat cake|Sing:25:sing,song,happy birthday|Open presents:20:presents,gifts|Play games:10:games|Blow out candles:10:candles,blow\nName a type of weather|Rain:32:rain|Snow:24:snow|Wind:16:wind|Thunderstorm:14:thunder,storm,thunderstorm|Fog:8:fog|Hail:6:hail\nName a place people go on vacation|Beach:30:beach,beaches|Hawaii:16:hawaii|Paris:14:paris|Mountains:12:mountain,mountains,ski|Disney World:10:disney,disneyland|Las Vegas:8:vegas,las vegas\nName something you plug in|Phone:30:phone,charger|TV:20:tv,television|Laptop:18:laptop,computer|Lamp:14:lamp|Toaster:10:toaster|Fridge:8:fridge\nName a sport played with a ball|Soccer:28:soccer|Basketball:26:basketball|Baseball:18:baseball|Football:14:football|Tennis:8:tennis|Golf:6:golf\nName a fruit that is red|Apple:36:apple|Strawberry:28:strawberry|Cherry:14:cherry|Raspberry:10:raspberry|Cranberry:6:cranberry|Pomegranate:6:pomegranate\nName something a student might forget|Homework:30:homework|Lunch:18:lunch|Pencil:14:pencil,pen|Backpack:14:backpack,bag|Textbook:12:book,textbook|Permission slip:6:permission slip\nName a famous superhero|Superman:30:superman|Batman:28:batman|Spider-Man:20:spiderman,spider-man,spider man|Wonder Woman:8:wonder woman|Iron Man:8:iron man|Hulk:6:hulk\nName a board game|Monopoly:32:monopoly|Scrabble:18:scrabble|Chess:16:chess|Clue:12:clue,cluedo|Risk:8:risk|Checkers:8:checkers,draughts\nName a vegetable kids dislike|Broccoli:34:broccoli|Brussels sprouts:20:brussels,sprouts|Spinach:16:spinach|Peas:12:peas|Carrots:8:carrots,carrot|Cauliflower:6:cauliflower\nName a reason people are late|Traffic:38:traffic|Overslept:26:overslept,slept,alarm|Weather:10:weather|Lost keys:10:keys,lost keys|Car trouble:8:car,car trouble|Forgot something:8:forgot\nName a snack at the movies|Popcorn:46:popcorn|Candy:18:candy|Soda:14:soda,drink|Nachos:10:nachos|Hot dog:6:hot dog|Pretzel:6:pretzel\nName something in a toolbox|Hammer:32:hammer|Screwdriver:24:screwdriver|Wrench:16:wrench|Pliers:12:pliers|Tape measure:8:tape measure,measuring tape|Nails:8:nails\nName something you do on your phone|Text:28:text,texting|Social media:24:social media,instagram,tiktok|Call:16:call,phone call|Take photos:14:photos,camera,pictures|Play games:10:games|Watch videos:8:videos,youtube\nName a famous cartoon character|Mickey Mouse:30:mickey,mickey mouse|Bugs Bunny:18:bugs bunny,bugs|SpongeBob:18:spongebob|Homer Simpson:12:homer,homer simpson|Scooby-Doo:8:scooby,scooby doo|Tom and Jerry:8:tom,jerry\nName something that comes in pairs|Shoes:32:shoes|Socks:26:socks|Gloves:14:gloves|Earrings:10:earrings|Eyes:10:eyes|Glasses:8:glasses\nName a holiday people decorate for|Christmas:46:christmas|Halloween:28:halloween|Easter:10:easter|Thanksgiving:6:thanksgiving|Fourth of July:6:fourth of july,july 4th|Valentine’s Day:4:valentines,valentine\nName something you do at a campfire|Roast marshmallows:34:marshmallow,marshmallows,smores,roast marshmallows|Tell stories:20:stories,ghost stories|Sing songs:16:sing,songs|Cook hot dogs:12:hot dogs,hot dog|Stay warm:10:warm|Play guitar:8:guitar\nName something in a school bag|Books:30:books,book|Pencil:24:pencil,pen|Lunch:14:lunch|Notebook:12:notebook|Calculator:10:calculator|Water bottle:10:water bottle,water\nName an animal at the zoo|Lion:28:lion|Elephant:24:elephant|Monkey:16:monkey|Giraffe:14:giraffe|Tiger:10:tiger|Zebra:8:zebra\nName a breakfast food|Eggs:30:eggs,egg|Cereal:24:cereal|Pancakes:16:pancakes|Bacon:12:bacon|Toast:10:toast|Waffles:8:waffles\nName a thing you do on a rainy day|Watch movies:30:movies,tv,watch tv|Read:20:read,book|Stay inside:16:inside,stay home|Play games:14:games|Take a nap:12:nap,sleep|Bake:8:bake,cook\n'+SVX).split('\n').map(function(l){var a=l.split('|');return{q:a[0],a:a.slice(1).map(function(x){var p=x.split(':');return[p[0],+p[1],p[2]||p[0].toLowerCase()]})}});
+mount:function(el){var TN=['Team 1','Team 2'],SVY=`Name something you do on your phone when bored|Scroll TikTok:34|Text friends:20|Play games:16|Watch YouTube:14|Check Instagram:10|Take selfies:6
+Name a social media app|Instagram:30|TikTok:28|Snapchat:18|Facebook:12|X:8|Pinterest:4
+Name a show people binge on Netflix|Stranger Things:34|Squid Game:22|Wednesday:16|Bridgerton:12|The Witcher:8
+Name something people forget when leaving the house|Phone:36|Keys:30|Wallet:22|Charger:12
+Name a fast food restaurant|McDonald's:38|Burger King:16|Wendy's:14|Taco Bell:12|Chick-fil-A:10|KFC:6|Subway:4
+Name a school subject students dread|Math:40|Science:18|History:15|English:12|Gym:9|Foreign language:6
+Name a pet people keep|Dog:48|Cat:34|Fish:10|Hamster:5|Bird:3
+Name a Disney movie|Frozen:26|The Lion King:24|Moana:16|Aladdin:12|Encanto:8|Coco:6|Mulan:5|Cinderella:3
+Name something in a school backpack|Pencils:28|Notebooks:24|Laptop:14|Water bottle:12|Lunch:10|Calculator:7|Headphones:5
+Name a reason people are late|Traffic:46|Overslept:28|Lost keys:12|Bad weather:8|Slow getting ready:6
+Name a fruit people put in smoothies|Banana:36|Strawberry:28|Mango:16|Blueberry:12|Pineapple:8
+Name a video game everyone plays|Fortnite:30|Minecraft:26|Roblox:18|Call of Duty:12|Mario Kart:8|Among Us:6
+Name a place where you wait in line|Grocery store:30|Amusement park:24|DMV:14|Bank:10|Movie theater:9|Airport:8|Coffee shop:5
+Name something you do before bed|Brush teeth:38|Scroll phone:26|Shower:16|Read:12|Set alarm:8
+Name a holiday people celebrate|Christmas:42|Halloween:22|Thanksgiving:16|Easter:10|New Year's:6|Valentine's Day:4
+Name something that comes in pairs|Shoes:30|Socks:26|Earrings:16|Gloves:12|Twins:8|Eyes:6|Dice:2
+Name a streaming service|Netflix:44|Disney+:18|YouTube:14|Hulu:10|Max:8|Prime Video:6
+Name a sport at the Olympics|Swimming:22|Gymnastics:20|Basketball:15|Track:13|Soccer:10|Tennis:8|Diving:7|Volleyball:5
+Name something people do at a sleepover|Watch movies:30|Stay up late:24|Eat snacks:18|Play games:14|Gossip:8|Truth or dare:6
+Name a superhero|Spider-Man:30|Batman:28|Superman:20|Iron Man:10|Wonder Woman:6|Black Panther:4|Hulk:2
+Name something you do at a concert|Sing:30|Dance:26|Take videos:20|Scream:12|Buy merch:8|Jump:4
+Name a breakfast food|Eggs:28|Cereal:24|Pancakes:16|Bacon:12|Toast:10|Waffles:6|Oatmeal:4
+Name a drink you order at a coffee shop|Latte:32|Iced coffee:22|Cappuccino:16|Frappuccino:14|Mocha:10|Espresso:6
+Name an animal you see at the zoo|Lion:24|Monkey:20|Elephant:20|Giraffe:14|Tiger:10|Penguin:8|Snake:4
+Name a job kids say they want|YouTuber:28|Doctor:22|Teacher:16|Athlete:14|Police officer:10|Astronaut:6|Vet:4
+Name a way to stay cool in summer|Swim:34|Air conditioning:28|Ice cream:16|Fan:12|Cold drink:10
+Name something people lose|Keys:34|Phone:28|Wallet:16|Socks:10|Glasses:7|Remote:5
+Name a type of weather people dislike|Rain:30|Snow:24|Heat:18|Wind:12|Fog:8|Humidity:5|Hail:3
+Name something you do at the mall|Shop:44|Eat:26|Watch a movie:12|Walk around:10|People watch:5|Play arcade:3
+Name something parents nag you about|Cleaning your room:34|Homework:26|Screen time:16|Chores:12|Eating veggies:8|Bedtime:4
+Name a car brand|Toyota:26|Ford:24|Honda:16|Tesla:14|Chevrolet:10|BMW:6|Mercedes:4
+Name a candy|Skittles:24|M&Ms:22|Snickers:16|Reese's:14|Twix:10|Starburst:8|Sour Patch Kids:6
+Name something in a kitchen|Fridge:30|Stove:24|Sink:18|Microwave:14|Oven:8|Toaster:6
+Name a musical instrument|Guitar:32|Piano:28|Drums:16|Violin:10|Trumpet:6|Flute:5|Saxophone:3
+Name something you do on a road trip|Listen to music:34|Play games:18|Eat snacks:18|Sleep:14|Take photos:10|Sing:6
+Name something sticky|Tape:24|Glue:22|Honey:18|Gum:14|Syrup:10|Slime:8|Candy:4
+Name something people do on their birthday|Eat cake:36|Get presents:24|Party:20|Blow out candles:12|Make a wish:8
+Name a pizza chain|Domino's:34|Pizza Hut:30|Papa John's:20|Little Caesars:10|Marco's:4|Papa Murphy's:2
+Name a sport played at high schools|Football:30|Basketball:26|Soccer:16|Baseball:10|Track:8|Volleyball:6|Swimming:4
+Name something you bring to a campfire|Marshmallows:32|Firewood:20|Tent:16|Chairs:12|Blankets:10|Flashlight:6|Hot dogs:4
+Name a favorite day of the week|Saturday:40|Friday:34|Sunday:16|Thursday:10`;var SV=('Name something you take to the beach|Towel:30:towel|Sunscreen:25:sunscreen,sunblock,lotion|Umbrella:15:umbrella,parasol|Sunglasses:12:sunglasses,shades|Water:10:water,drink,drinks|Snacks:8:snacks,food,chips\nName a popular pizza topping|Pepperoni:38:pepperoni|Cheese:18:cheese|Mushrooms:16:mushroom,mushrooms|Sausage:14:sausage|Onions:8:onion,onions|Pineapple:6:pineapple\nName something you do first thing in the morning|Brush teeth:32:brush teeth,brush,teeth|Check phone:24:phone,check phone|Shower:20:shower|Make coffee:14:coffee|Use the bathroom:10:bathroom,toilet\nName a pet people keep|Dog:45:dog,puppy|Cat:35:cat,kitten|Fish:10:fish|Bird:6:bird,parrot|Hamster:4:hamster\nName a school subject|Math:34:math,maths|Science:24:science|English:18:english|History:14:history|Art:10:art\nName something found in a kitchen|Fridge:30:fridge,refrigerator|Stove:26:stove,cooker|Sink:18:sink|Microwave:14:microwave|Oven:12:oven\nName something people do at a birthday party|Eat cake:35:cake,eat cake|Sing:25:sing,song,happy birthday|Open presents:20:presents,gifts|Play games:10:games|Blow out candles:10:candles,blow\nName a type of weather|Rain:32:rain|Snow:24:snow|Wind:16:wind|Thunderstorm:14:thunder,storm,thunderstorm|Fog:8:fog|Hail:6:hail\nName a place people go on vacation|Beach:30:beach,beaches|Hawaii:16:hawaii|Paris:14:paris|Mountains:12:mountain,mountains,ski|Disney World:10:disney,disneyland|Las Vegas:8:vegas,las vegas\nName something you plug in|Phone:30:phone,charger|TV:20:tv,television|Laptop:18:laptop,computer|Lamp:14:lamp|Toaster:10:toaster|Fridge:8:fridge\nName a sport played with a ball|Soccer:28:soccer|Basketball:26:basketball|Baseball:18:baseball|Football:14:football|Tennis:8:tennis|Golf:6:golf\nName a fruit that is red|Apple:36:apple|Strawberry:28:strawberry|Cherry:14:cherry|Raspberry:10:raspberry|Cranberry:6:cranberry|Pomegranate:6:pomegranate\nName something a student might forget|Homework:30:homework|Lunch:18:lunch|Pencil:14:pencil,pen|Backpack:14:backpack,bag|Textbook:12:book,textbook|Permission slip:6:permission slip\nName a famous superhero|Superman:30:superman|Batman:28:batman|Spider-Man:20:spiderman,spider-man,spider man|Wonder Woman:8:wonder woman|Iron Man:8:iron man|Hulk:6:hulk\nName a board game|Monopoly:32:monopoly|Scrabble:18:scrabble|Chess:16:chess|Clue:12:clue,cluedo|Risk:8:risk|Checkers:8:checkers,draughts\nName a vegetable kids dislike|Broccoli:34:broccoli|Brussels sprouts:20:brussels,sprouts|Spinach:16:spinach|Peas:12:peas|Carrots:8:carrots,carrot|Cauliflower:6:cauliflower\nName a reason people are late|Traffic:38:traffic|Overslept:26:overslept,slept,alarm|Weather:10:weather|Lost keys:10:keys,lost keys|Car trouble:8:car,car trouble|Forgot something:8:forgot\nName a snack at the movies|Popcorn:46:popcorn|Candy:18:candy|Soda:14:soda,drink|Nachos:10:nachos|Hot dog:6:hot dog|Pretzel:6:pretzel\nName something in a toolbox|Hammer:32:hammer|Screwdriver:24:screwdriver|Wrench:16:wrench|Pliers:12:pliers|Tape measure:8:tape measure,measuring tape|Nails:8:nails\nName something you do on your phone|Text:28:text,texting|Social media:24:social media,instagram,tiktok|Call:16:call,phone call|Take photos:14:photos,camera,pictures|Play games:10:games|Watch videos:8:videos,youtube\nName a famous cartoon character|Mickey Mouse:30:mickey,mickey mouse|Bugs Bunny:18:bugs bunny,bugs|SpongeBob:18:spongebob|Homer Simpson:12:homer,homer simpson|Scooby-Doo:8:scooby,scooby doo|Tom and Jerry:8:tom,jerry\nName something that comes in pairs|Shoes:32:shoes|Socks:26:socks|Gloves:14:gloves|Earrings:10:earrings|Eyes:10:eyes|Glasses:8:glasses\nName a holiday people decorate for|Christmas:46:christmas|Halloween:28:halloween|Easter:10:easter|Thanksgiving:6:thanksgiving|Fourth of July:6:fourth of july,july 4th|Valentine’s Day:4:valentines,valentine\nName something you do at a campfire|Roast marshmallows:34:marshmallow,marshmallows,smores,roast marshmallows|Tell stories:20:stories,ghost stories|Sing songs:16:sing,songs|Cook hot dogs:12:hot dogs,hot dog|Stay warm:10:warm|Play guitar:8:guitar\nName something in a school bag|Books:30:books,book|Pencil:24:pencil,pen|Lunch:14:lunch|Notebook:12:notebook|Calculator:10:calculator|Water bottle:10:water bottle,water\nName an animal at the zoo|Lion:28:lion|Elephant:24:elephant|Monkey:16:monkey|Giraffe:14:giraffe|Tiger:10:tiger|Zebra:8:zebra\nName a breakfast food|Eggs:30:eggs,egg|Cereal:24:cereal|Pancakes:16:pancakes|Bacon:12:bacon|Toast:10:toast|Waffles:8:waffles\nName a thing you do on a rainy day|Watch movies:30:movies,tv,watch tv|Read:20:read,book|Stay inside:16:inside,stay home|Play games:14:games|Take a nap:12:nap,sleep|Bake:8:bake,cook\n'+SVX+'\n'+SVY).split('\n').filter(function(l){return l.indexOf('|')>0}).map(function(l){var a=l.split('|');return{q:a[0],a:a.slice(1).map(function(x){var p=x.split(':');return[p[0],+p[1],p[2]||p[0].toLowerCase()]})}});
 function mt(q,v){var ix=-1;q.a.forEach(function(x,k){if(x[2].split(',').indexOf(v)>-1)ix=k});if(ix<0)q.a.forEach(function(x,k){x[2].split(',').forEach(function(al){if(v.length>=4&&(al.indexOf(v)>-1||(v.indexOf(al)>-1&&al.length>=4)))ix=k})});var fx=false;if(ix<0){var m=fz(v,q.a.map(function(x){return x[2].split(',')}));if(m.i>-1){ix=m.i;fx=true}}return{ix:ix,fx:fx}}
 function qh(q){return'<h3>We asked 100 people: '+q.q+'</h3>'}
 function brd(q,rev,all){return q.a.map(function(x,k){var f=rev.indexOf(k)>-1;return'<div class="card'+(f?' ok':'')+'" style="padding:8px;margin:4px 0;display:flex;justify-content:space-between"><span>'+(k+1)+'. '+(f||all?x[0]:'???')+'</span><b>'+(f||all?x[1]:'')+'</b></div>'}).join('')}
 function ask(h,ph,cb){el.innerHTML=h+'<p><input id="gi" autocomplete="off" placeholder="'+ph+'" aria-label="Answer"></p><button class="p" id="gs">Lock in</button>';var gi=$('#gi');gi.focus();function sub(){var v=gi.value.toLowerCase().trim();if(v)cb(v)}gi.onkeydown=function(e){if(e.key==='Enter')sub()};$('#gs').onclick=sub}
-function fmRun(fq,tm,solo,sc){var r1=[],r2=[],T=50,L=solo?['Player 1','Player 2']:['Team 1','Team 2'];
-el.innerHTML='<div class="card pop" style="text-align:center;padding:20px"><b style="font-size:20px">\ud83d\udcb0 FAST MONEY</b><p>'+(solo?'Bonus round! Same rules as the show.':'Head to head! Both teams play and the higher total wins a point.')+'</p><p class="mut">'+(solo?'Round 1: 5 questions in 50 seconds. Round 2: the same 5 in 50 seconds, without repeating your round 1 answers. Reach 200 to win!':'Team 1 answers 5 questions in 50 seconds. Then Team 2 answers the same 5 in 50 seconds and cannot repeat Team 1\u2019s answers. The higher total wins!')+'</p>'+(solo?'':'<p class="mut">Team 2: look away until your turn.</p>')+'<button class="p" id="fs">'+L[0]+' ready</button></div>';$('#fs').onclick=function(){turn(0)};
+function fmRun(fq,tm,solo,sc){var r1=[],r2=[],T=50,L=solo?['Player 1','Player 2']:[''+TN[0]+'',''+TN[1]+''];
+el.innerHTML='<div class="card pop" style="text-align:center;padding:20px"><b style="font-size:20px">\ud83d\udcb0 FAST MONEY</b><p>'+(solo?'Bonus round! Same rules as the show.':'Head to head! Both teams play and the higher total wins a point.')+'</p><p class="mut">'+(solo?'Round 1: 5 questions in 50 seconds. Round 2: the same 5 in 50 seconds, without repeating your round 1 answers. Reach 200 to win!':''+TN[0]+' answers 5 questions in 50 seconds. Then '+TN[1]+' answers the same 5 in 50 seconds and cannot repeat '+TN[0]+'\u2019s answers. The higher total wins!')+'</p>'+(solo?'':'<p class="mut">'+TN[1]+': look away until your turn.</p>')+'<button class="p" id="fs">'+L[0]+' ready</button></div>';$('#fs').onclick=function(){turn(0)};
 function turn(p){var k=0,rs=[],msg='',ended=false;
 function show(){if(ended)return;el.innerHTML='<div class="bar"><i id="tb" style="width:100%"></i></div><div class="mut" style="display:flex;justify-content:space-between"><span>'+L[p]+' \u00b7 Q'+(k+1)+'/5</span><span>'+msg+'</span></div><h3>We asked 100 people: '+fq[k].q+'</h3><p><input id="gi" autocomplete="off" placeholder="Fast! Type an answer" aria-label="Answer"></p><button class="p" id="gs">Lock in</button> <button class="s" id="pa">Pass</button>';var gi=$('#gi');gi.focus();gi.onkeydown=function(e){if(e.key==='Enter')sub()};$('#gs').onclick=sub;$('#pa').onclick=function(){rec('',-1)}}
 function sub(){var v=$('#gi').value.toLowerCase().trim();if(!v)return;var r=mt(fq[k],v);if(p&&(r1[k].ix>-1?r.ix===r1[k].ix:(r.ix===-1&&v===r1[k].t))){msg=L[0]+' said that! Try another.';sfx('eh');show();return}rec(v,r.ix)}
 function rec(v,ix){rs.push({t:v,ix:ix,pts:ix>-1?fq[k].a[ix][1]:0});sfx(ix>-1?'ding':'eh');k++;msg='';if(k>=5)endT();else show()}
-function endT(){if(ended)return;ended=true;stopTimer();while(rs.length<5)rs.push({t:'',ix:-1,pts:0});if(p){r2=rs;done()}else{r1=rs;el.innerHTML='<div class="card pop" style="text-align:center;padding:20px"><b>'+L[0]+' is done!</b><p class="mut">'+(solo?'Answers stay hidden. Round 2 is next and you cannot repeat your round 1 answers.':'Answers stay hidden. Pass the device to Team 2.')+'</p><button class="p" id="nx">'+L[1]+' ready</button></div>';$('#nx').onclick=function(){turn(1)}}}
+function endT(){if(ended)return;ended=true;stopTimer();while(rs.length<5)rs.push({t:'',ix:-1,pts:0});if(p){r2=rs;done()}else{r1=rs;el.innerHTML='<div class="card pop" style="text-align:center;padding:20px"><b>'+L[0]+' is done!</b><p class="mut">'+(solo?'Answers stay hidden. Round 2 is next and you cannot repeat your round 1 answers.':'Answers stay hidden. Pass the device to '+TN[1]+'.')+'</p><button class="p" id="nx">'+L[1]+' ready</button></div>';$('#nx').onclick=function(){turn(1)}}}
 startTimer(T,function(f){var b=$('#tb');if(b){b.style.width=f*100+'%';b.style.background='hsl('+Math.round(f*120)+',85%,45%)'}},endT);show()}
 function done(){var t1=r1.reduce(function(n,x){return n+x.pts},0),t2=r2.reduce(function(n,x){return n+x.pts},0),g=t1+t2;
 function cell(x,j){return(x.t||'(none)')+(x.ix>-1?' \u2192 '+fq[j].a[x.ix][0]+' ('+x.pts+')':' (0)')}
-var rows=fq.map(function(q,j){return'<div class="card" style="padding:8px;margin:4px 0"><small>'+q.q+'</small><br>'+L[0]+': '+cell(r1[j],j)+'<br>'+L[1]+': '+cell(r2[j],j)+'</div>'}).join(''),top;
+var rows=fq.map(function(q,j){return'<div class="card" style="padding:8px;margin:4px 0"><small>'+q.q+'</small><br><small class="mut">Survey: '+q.a.map(function(x,k){return(k?'':'<b>')+x[0]+' '+x[1]+(k?'':'</b>')}).join(' · ')+'</small><br>'+L[0]+': '+cell(r1[j],j)+'<br>'+L[1]+': '+cell(r2[j],j)+'</div>'}).join(''),top;
 if(solo){var win=g>=200;sfx(win?'win':'lose');P.xp+=Math.round((sc[0]+sc[1]+g)/4);saveP();top='<div class="card pop" style="text-align:center;padding:18px"><div class="big" style="font-size:40px">'+g+' / 200</div><b>'+(win?'\ud83c\udf89 You win the grand prize!':'So close! You fall short of 200.')+'</b><p class="mut">Round 1: '+t1+' \u00b7 Round 2: '+t2+'</p></div>'}
 else{var mp=[0,0],ma=sc[0]>sc[1]?0:sc[1]>sc[0]?1:-1,fw=t1>t2?0:t2>t1?1:-1,tot=[sc[0]+t1,sc[1]+t2],ch;if(ma>-1)mp[ma]++;if(fw>-1)mp[fw]++;ch=mp[0]!==mp[1]?(mp[0]>mp[1]?0:1):(tot[0]!==tot[1]?(tot[0]>tot[1]?0:1):-1);sfx('win');P.xp+=Math.round((tot[0]+tot[1])/8);saveP();
-top='<div class="card pop" style="text-align:center;padding:18px"><div class="big" style="font-size:40px">'+mp[0]+' \u2013 '+mp[1]+'</div><b>'+(ch<0?'It is a dead heat!':'\ud83c\udf89 Team '+(ch+1)+' wins the match!')+'</b>'+(ch>-1&&mp[0]===mp[1]?'<p class="mut">Level on points, so total points decided it ('+tot[0]+' to '+tot[1]+').</p>':'')+'<p class="mut">Main game: Team 1 '+sc[0]+' \u2013 Team 2 '+sc[1]+(ma<0?' (no point)':' \u2192 point to Team '+(ma+1))+'<br>Fast Money: Team 1 '+t1+' \u2013 Team 2 '+t2+(fw<0?' (no point)':' \u2192 point to Team '+(fw+1))+'</p></div>'}
+top='<div class="card pop" style="text-align:center;padding:18px"><div class="big" style="font-size:40px">'+mp[0]+' \u2013 '+mp[1]+'</div><b>'+(ch<0?'It is a dead heat!':'\ud83c\udf89 '+TN[ch]+' wins the match!')+'</b>'+(ch>-1&&mp[0]===mp[1]?'<p class="mut">Level on points, so total points decided it ('+tot[0]+' to '+tot[1]+').</p>':'')+'<p class="mut">Main game: '+TN[0]+' '+sc[0]+' \u2013 '+TN[1]+' '+sc[1]+(ma<0?' (no point)':' \u2192 point to '+TN[ma])+'<br>Fast Money: '+TN[0]+' '+t1+' \u2013 '+TN[1]+' '+t2+(fw<0?' (no point)':' \u2192 point to '+TN[fw])+'</p></div>'}
 el.innerHTML=top+rows+'<p><button class="p" id="ag">Play again</button></p>';$('#ag').onclick=menu}}
-function feud2(){var host={q:null,rev:null,peek:false};el.onclick=function(e){var t=e.target;if(t&&t.id==='pk'&&host.q){host.peek=!host.peek;$('#bd').innerHTML=brd(host.q,host.rev,host.peek);t.textContent=host.peek?'\ud83d\ude48 Hide answers':'\ud83d\udc41 Host: show answers'}};var NR=5,pool=shuf(SV.filter(function(q){return q.a.length>=5}),Math.random),qs=pool.slice(0,NR),fq=pool.slice(NR,NR+5),sc=[0,0],i=0;
-function head(m){return'<div style="display:flex;justify-content:space-between" class="mut"><span>Round '+(i+1)+'/'+NR+(m>1?' \u00b7 DOUBLE POINTS':'')+'</span><span>Team 1: '+sc[0]+' \u2013 Team 2: '+sc[1]+'</span></div>'}
+function feud2(){el.innerHTML='<div class="card"><b style="margin:0">Team names</b><p><input id="svA" maxlength="16" aria-label="Team 1 name" value="'+esc(TN[0])+'"></p><p><input id="svB" maxlength="16" aria-label="Team 2 name" value="'+esc(TN[1])+'"></p><button class="p" id="svGo" style="width:100%;padding:14px">Start</button></div>';var on=false;function go(e){if(e)e.preventDefault();if(on)return;on=true;var a=($('#svA').value||'').trim()||'Team 1',b=($('#svB').value||'').trim()||'Team 2';if(a.toLowerCase()===b.toLowerCase())b+=' 2';TN[0]=esc(a);TN[1]=esc(b);feud2b()}var g=$('#svGo');g.onclick=go;g.addEventListener('touchend',go);['#svA','#svB'].forEach(function(k){$(k).onkeydown=function(e){if(e.key==='Enter')go(e)}})}
+function feud2b(){var host={q:null,rev:null,peek:false};el.onclick=function(e){var t=e.target;if(t&&t.id==='pk'&&host.q){host.peek=!host.peek;$('#bd').innerHTML=brd(host.q,host.rev,host.peek);t.textContent=host.peek?'\ud83d\ude48 Hide answers':'\ud83d\udc41 Host: show answers'}};var NR=5,pool=shuf(SV.filter(function(q){return q.a.length>=4}),Math.random),qs=pool.slice(0,NR),fq=pool.slice(NR,NR+5),sc=[0,0],i=0;
+function head(m){return'<div style="display:flex;justify-content:space-between" class="mut"><span>Round '+(i+1)+'/'+NR+(m>1?' \u00b7 DOUBLE POINTS':'')+'</span><span>'+TN[0]+': '+sc[0]+' \u2013 '+TN[1]+': '+sc[1]+'</span></div>'}
 function round(){var q=qs[i],rev=[],st=0,mult=i===NR-1?2:1,first=i%2,att=0,ans=[-2,-2],msg='';
 function bk(){return rev.reduce(function(n,k){return n+q.a[k][1]},0)}
 function top(x){host.q=q;host.rev=rev;host.peek=false;return head(mult)+qh(q)+'<div id="bd">'+brd(q,rev,false)+'</div><p><button class="s" id="pk">\ud83d\udc41 Host: show answers</button></p><p class="mut">'+msg+'</p>'+x}
-function face(w){ask(top('<p><b>Face-off!</b> One player from each team steps up. No buzzer, so each answers in turn. Team '+(w+1)+' answers now.</p>'),'Team '+(w+1)+' answer',function(v){var r=mt(q,v);if(r.ix>-1&&rev.indexOf(r.ix)<0){rev.push(r.ix);ans[w]=r.ix;msg='Team '+(w+1)+': survey says YES ('+q.a[r.ix][1]+')!';sfx('ding')}else{ans[w]=-1;msg='Team '+(w+1)+': '+(r.ix>-1?'already up there':'survey says NO')+'.';sfx('eh')}if(w===first){var mx=Math.max.apply(null,q.a.map(function(x){return x[1]}));if(ans[w]>-1&&q.a[ans[w]][1]>=mx){msg+=' That is the top answer! Straight to the play or pass decision.';return resolve()}face(1-first)}else resolve()})}
+function face(w){ask(top('<p><b>Face-off!</b> One player from each team steps up. No buzzer, so each answers in turn. '+TN[w]+' answers now.</p>'),TN[w]+' answer',function(v){var r=mt(q,v);if(r.ix>-1&&rev.indexOf(r.ix)<0){rev.push(r.ix);ans[w]=r.ix;msg=TN[w]+': survey says YES ('+q.a[r.ix][1]+')!';sfx('ding')}else{ans[w]=-1;msg=TN[w]+': '+(r.ix>-1?'already up there':'survey says NO')+'.';sfx('eh')}if(w===first){var mx=Math.max.apply(null,q.a.map(function(x){return x[1]}));if(ans[w]>-1&&q.a[ans[w]][1]>=mx){msg+=' That is the top answer! Straight to the play or pass decision.';return resolve()}face(1-first)}else resolve()})}
 function resolve(){var a=ans[first],b=ans[1-first],w;if(a<0&&b<0){att++;if(att<2){msg='Both missed. Face-off again!';ans=[-2,-2];return face(first)}w=Math.random()<.5?first:1-first;msg='Nobody scored, so control is drawn at random.'}else if(a<0)w=1-first;else if(b<0)w=first;else w=q.a[a][1]>=q.a[b][1]?first:1-first;
-el.innerHTML=top('<p><b>Team '+(w+1)+' wins the face-off!</b> Play the board, or pass it to Team '+(2-w)+'?</p><button class="p" id="pl">Play</button> <button class="s" id="ps">Pass</button>');$('#pl').onclick=function(){msg='';play(w)};$('#ps').onclick=function(){msg='';play(1-w)}}
-function play(ct){function draw(){ask(top('<p>Team '+(ct+1)+' is playing \u00b7 '+'\u274c'.repeat(st)+'\u2b1c'.repeat(3-st)+' \u00b7 bank '+bk()*mult+'</p>'),'Team '+(ct+1)+' answer',function(v){var r=mt(q,v);if(r.ix<0){st++;sfx('x');msg='Survey says: NO!';if(st>=3){msg='Three strikes!';return steal(ct)}}else if(rev.indexOf(r.ix)>-1){msg='Already up there';sfx('eh')}else{rev.push(r.ix);msg=(r.fx?'Autocorrected \u00b7 ':'')+'Survey says: YES!';sfx('ding');if(rev.length===q.a.length)return fin(ct,'Team '+(ct+1)+' cleared the board!')}draw()})}draw()}
-function steal(ct){var ot=1-ct;ask(top('<p><b>Team '+(ot+1)+' gets ONE chance to steal all '+bk()*mult+' points!</b> Name any answer left on the board.</p>'),'Steal answer',function(v){var r=mt(q,v);if(r.ix>-1&&rev.indexOf(r.ix)<0){rev.push(r.ix);sfx('win');fin(ot,'STOLEN! Team '+(ot+1)+' takes the bank.')}else{sfx('lose');fin(ct,'Steal failed. Team '+(ct+1)+' keeps the bank.')}})}
-function fin(w,m){var pts=bk()*mult;sc[w]+=pts;var last=i===NR-1;el.innerHTML=head(mult)+qh(q)+brd(q,rev,true)+'<p><b>'+m+'</b> Team '+(w+1)+' scores '+pts+'.</p><button class="p" id="nx">'+(last?'Go to Fast Money':'Next round')+'</button>';$('#nx').onclick=function(){i++;last?fm():round()}}
+el.innerHTML=top('<p><b>'+TN[w]+' wins the face-off!</b> Play the board, or pass it to '+TN[1-w]+'?</p><button class="p" id="pl">Play</button> <button class="s" id="ps">Pass</button>');$('#pl').onclick=function(){msg='';play(w)};$('#ps').onclick=function(){msg='';play(1-w)}}
+function play(ct){function draw(){ask(top('<p>'+TN[ct]+' is playing \u00b7 '+'\u274c'.repeat(st)+'\u2b1c'.repeat(3-st)+' \u00b7 bank '+bk()*mult+'</p>'),TN[ct]+' answer',function(v){var r=mt(q,v);if(r.ix<0){st++;sfx('x');msg='Survey says: NO!';if(st>=3){msg='Three strikes!';return steal(ct)}}else if(rev.indexOf(r.ix)>-1){msg='Already up there';sfx('eh')}else{rev.push(r.ix);msg=(r.fx?'Autocorrected \u00b7 ':'')+'Survey says: YES!';sfx('ding');if(rev.length===q.a.length)return fin(ct,TN[ct]+' cleared the board!')}draw()})}draw()}
+function steal(ct){var ot=1-ct;ask(top('<p><b>'+TN[ot]+' gets ONE chance to steal all '+bk()*mult+' points!</b> Name any answer left on the board.</p>'),'Steal answer',function(v){var r=mt(q,v);if(r.ix>-1&&rev.indexOf(r.ix)<0){rev.push(r.ix);sfx('win');fin(ot,'STOLEN! '+TN[ot]+' takes the bank.')}else{sfx('lose');fin(ct,'Steal failed. '+TN[ct]+' keeps the bank.')}})}
+function fin(w,m){var pts=bk()*mult;sc[w]+=pts;var last=i===NR-1;el.innerHTML=head(mult)+qh(q)+brd(q,rev,true)+'<p><b>'+m+'</b> '+TN[w]+' scores '+pts+'.</p><button class="p" id="nx">'+(last?'Go to Fast Money':'Next round')+'</button>';$('#nx').onclick=function(){i++;last?fm():round()}}
 face(first)}
 function fm(){fmRun(fq,sc[0]>=sc[1]?0:1,false,sc)}
 round()}
 function menu(){el.innerHTML='<div class="card"><label>Mode<select id="md"><option value="1">Solo</option><option value="2">Two teams (face-offs, steals and Fast Money)</option></select></label><p class="mut">'+SV.length+' surveys \u00b7 solo: 5 to 8 rounds</p><button class="p" id="go">Start</button></div>';$('#go').onclick=function(){+$('#md').value===2?feud2():run(1)};addArc(el,'sv',40,function(k){run(1,k)},menu,'Survey Showdown archive (solo, 5 rounds)')}
-function run(nt,ak){var NR=ak?5:5+Math.floor(Math.random()*4),qs=shuf(SV,ak?rng(seed('sv-arc:'+ak)):Math.random).slice(0,NR),i=0,sc=[0,0];function round(){var q=qs[i],rev=[],st=0,bank=0,msg='',done=false,tm=i%nt;function draw(){var h='<div style="display:flex;justify-content:space-between" class="mut"><span>Round '+(i+1)+'/'+NR+(nt>1?' \u00b7 Team '+(tm+1):'')+'</span><span>'+(nt>1?sc[0]+' \u2013 '+sc[1]:sc[0])+'</span></div><h3>We asked 100 people: '+q.q+'</h3><p>'+'\u274c'.repeat(st)+'\u2b1c'.repeat(3-st)+' <span class="mut">'+msg+'</span></p>'+q.a.map(function(x,k){var f=rev.indexOf(k)>-1;return'<div class="card'+(f?' ok':'')+'" style="padding:8px;margin:4px 0;display:flex;justify-content:space-between"><span>'+(k+1)+'. '+(f||done?x[0]:'???')+'</span><b>'+(f||done?x[1]:'')+'</b></div>'}).join('');if(done)h+='<p><b>+'+bank+' points</b></p><button class="p" id="nx">'+(i<NR-1?'Next round':'See results')+'</button>';else h+='<p><input id="gi" autocomplete="off" placeholder="Type an answer" aria-label="Answer"></p><button class="p" id="gs">Guess</button>';el.innerHTML=h;if(done){$('#nx').onclick=function(){sc[tm]+=bank;i++;i<NR?round():fin()};return}var gi=$('#gi');gi.focus();gi.onkeydown=function(e){if(e.key==='Enter')go()};$('#gs').onclick=go}
+function run(nt,ak){var NR=ak?5:5+Math.floor(Math.random()*4),qs=shuf(SV,ak?rng(seed('sv-arc:'+ak)):Math.random).slice(0,NR),i=0,sc=[0,0];function round(){var q=qs[i],rev=[],st=0,bank=0,msg='',done=false,tm=i%nt;function draw(){var h='<div style="display:flex;justify-content:space-between" class="mut"><span>Round '+(i+1)+'/'+NR+(nt>1?' \u00b7 '+TN[tm]:'')+'</span><span>'+(nt>1?sc[0]+' \u2013 '+sc[1]:sc[0])+'</span></div><h3>We asked 100 people: '+q.q+'</h3><p>'+'\u274c'.repeat(st)+'\u2b1c'.repeat(3-st)+' <span class="mut">'+msg+'</span></p>'+q.a.map(function(x,k){var f=rev.indexOf(k)>-1;return'<div class="card'+(f?' ok':'')+'" style="padding:8px;margin:4px 0;display:flex;justify-content:space-between"><span>'+(k+1)+'. '+(f||done?x[0]:'???')+'</span><b>'+(f||done?x[1]:'')+'</b></div>'}).join('');if(done)h+='<p><b>+'+bank+' points</b></p><button class="p" id="nx">'+(i<NR-1?'Next round':'See results')+'</button>';else h+='<p><input id="gi" autocomplete="off" placeholder="Type an answer" aria-label="Answer"></p><button class="p" id="gs">Guess</button>';el.innerHTML=h;if(done){$('#nx').onclick=function(){sc[tm]+=bank;i++;i<NR?round():fin()};return}var gi=$('#gi');gi.focus();gi.onkeydown=function(e){if(e.key==='Enter')go()};$('#gs').onclick=go}
 function go(){var v=$('#gi').value.toLowerCase().trim();if(v.length<2)return;var ix=-1;q.a.forEach(function(x,k){x[2].split(',').forEach(function(al){if(v===al||(v.length>=4&&(al.indexOf(v)>-1||v.indexOf(al)>-1&&al.length>=4)))ix=k})});var fx=false;if(ix<0){var m=fz(v,q.a.map(function(x){return x[2].split(',')}));if(m.i>-1){ix=m.i;fx=true}}if(ix<0){st++;msg='Survey says: no';sfx('x')}else if(rev.indexOf(ix)>-1){msg='Already up there';sfx('eh')}else{rev.push(ix);bank+=q.a[ix][1];msg=(fx?'Autocorrected \u2014 ':'')+'Survey says: yes!';sfx('ding')}if(st>=3||rev.length===q.a.length)done=true;draw()}draw()}
-function fin(){sfx('win');var tot=sc[0]+sc[1];P.xp+=Math.round(tot/4);saveP();var w=nt>1?(sc[0]===sc[1]?'Tie game!':'Team '+(sc[0]>sc[1]?1:2)+' wins!'):'Final score';el.innerHTML='<div class="card pop" style="text-align:center;padding:24px"><p class="mut">'+w+' \u00b7 '+NR+' rounds</p><div class="big" style="font-size:44px">'+(nt>1?sc[0]+' \u2013 '+sc[1]:sc[0])+'</div><button class="p" id="ag">Replay</button>'+(nt===1?' <button class="p" id="fmb">\ud83d\udcb0 Fast Money bonus</button>':'')+'</div>';$('#ag').onclick=menu;var fb=$('#fmb');if(fb)fb.onclick=function(){var fq=shuf(SV.filter(function(q){return q.a.length>=5&&qs.indexOf(q)<0}),ak?rng(seed('sv-fm:'+ak)):Math.random).slice(0,5);fmRun(fq,0,true,sc)}}round()}menu()}});
+function fin(){sfx('win');var tot=sc[0]+sc[1];P.xp+=Math.round(tot/4);saveP();var w=nt>1?(sc[0]===sc[1]?'Tie game!':TN[sc[0]>sc[1]?0:1]+' wins!'):'Final score';el.innerHTML='<div class="card pop" style="text-align:center;padding:24px"><p class="mut">'+w+' \u00b7 '+NR+' rounds</p><div class="big" style="font-size:44px">'+(nt>1?sc[0]+' \u2013 '+sc[1]:sc[0])+'</div><button class="p" id="ag">Replay</button>'+(nt===1?' <button class="p" id="fmb">\ud83d\udcb0 Fast Money bonus</button>':'')+'</div>';$('#ag').onclick=menu;var fb=$('#fmb');if(fb)fb.onclick=function(){var fq=shuf(SV.filter(function(q){return q.a.length>=4&&qs.indexOf(q)<0}),ak?rng(seed('sv-fm:'+ak)):Math.random).slice(0,5);fmRun(fq,0,true,sc)}}round()}menu()}});
 // Memory Match
 register({id:'memory',title:'Memory Match',dept:'arcade',emoji:'🃏',c:['#ff4f9a','#7b3df5'],blurb:'Flip cards and match all the pairs in few moves.',how:'Tap two cards to flip them. Matching pairs stay open. Clear the board in as few moves as you can.',
 mount:function(el){var sv=S.get('mm',{best:0}),E=['🍕','🚀','🎸','🐙','🌋','🎲','🦄','🍩'];function menu(){el.innerHTML='<p class="mut">Best: '+(sv.best||'–')+' moves</p><button class="p" id="go">Random board</button>';$('#go').onclick=function(){start()};addArc(el,'mm',30,start,menu,'Memory Match archive')}
@@ -1471,17 +1512,45 @@ function draw(){el.innerHTML='<div class="mut" style="display:flex;justify-conte
 $('#fm').onclick=function(){fm=!fm;draw()};[].forEach.call(el.querySelectorAll('[data-m]'),function(b){var i=+b.dataset.m;function fg(){if(rev[i]||over)return;flag[i]=!flag[i];fl+=flag[i]?1:-1;sfx('tick');draw()}b.onclick=function(){if(over)return;if(fm)fg();else{reveal(i);draw()}};b.oncontextmenu=function(e){e.preventDefault();fg()}});if(over){$('#ag').onclick=function(){run(k)};$('#mn').onclick=menu}}draw()}
 menu()}});
 // Lemonade Stand
-register({id:'lemonade',title:'Lemonade Stand',dept:'simulators',emoji:'🍋',c:['#facc15','#2eb872'],blurb:'Run a lemonade stand for 14 days and make a profit.',how:'Each day, check the weather, then choose how many cups to make (30¢ each), your price, and your ad budget. Hot days sell more, high prices sell fewer, and running out of cups hurts your reputation. You start with $20. Finish the 14 days with as much cash as you can. The archive gives everyone the same weather and events.',
-mount:function(el){var sv=S.get('lem',{best:0}),W=[['☀️ Sunny',1.4],['⛅ Cloudy',1],['🌧️ Rainy',.45],['🔥 Heatwave',1.9]],EV=[['',1],['',1],['',1],['🎪 Street fair nearby',1.5],['🏫 School is out',1.25],['🚧 Road closed',.7]];
-function menu(){el.innerHTML='<p class="mut">Best final cash: $'+sv.best.toFixed(2)+'</p><button class="p" id="go">Open for business</button>';$('#go').onclick=function(){run()};addArc(el,'lem',30,run,menu,'Lemonade Stand archive')}
-function run(k){k=typeof k==='number'?k:0;var r=k?rng(seed('lem:'+k)):Math.random,days=[],i;for(i=0;i<14;i++)days.push({w:W[Math.floor(r()*4)],e:EV[Math.floor(r()*EV.length)],n:.85+r()*.3});
-var d=0,cash=20,rep=1,log=[];
-function plan(){var D=days[d];el.innerHTML='<div class="mut" style="display:flex;justify-content:space-between"><span>Day '+(d+1)+'/14'+(k?' · #'+k:'')+'</span><b>💵 $'+cash.toFixed(2)+'</b></div><div class="card"><div style="font-size:26px">'+D.w[0]+'</div>'+(D.e[0]?'<div>'+D.e[0]+'</div>':'')+'<p class="mut">Reputation: '+Math.round(rep*100)+'%</p></div><div class="card"><label>Cups to make: <b id="vc">40</b><input type="range" id="c" min="0" max="150" step="5" value="40"></label><label>Price per cup: <b id="vp">$1.00</b><input type="range" id="p" min="25" max="300" step="25" value="100"></label><label>Ad budget: <b id="va">$0</b><input type="range" id="a" min="0" max="10" step="1" value="0"></label><p class="mut" id="cost"></p><button class="p" id="go">Open the stand</button></div>';
-function upd(){var c=+$('#c').value,p=+$('#p').value/100,a=+$('#a').value;$('#vc').textContent=c;$('#vp').textContent='$'+p.toFixed(2);$('#va').textContent='$'+a;var cost=c*.3+a;$('#cost').textContent='Cost today: $'+cost.toFixed(2)+(cost>cash?' (not enough cash)':'');$('#go').disabled=cost>cash}
-['c','p','a'].forEach(function(x){$('#'+x).oninput=upd});upd();$('#go').onclick=function(){var c=+$('#c').value,p=+$('#p').value/100,a=+$('#a').value,dem=Math.max(0,Math.round(38*D.w[1]*D.e[1]*(1+a*.09)*rep*Math.max(.05,1.5-p*.55)*D.n)),sold=Math.min(c,dem),lost=Math.max(0,dem-c),rev=sold*p,cost=c*.3+a,prof=rev-cost;cash+=prof;rep=Math.max(.6,Math.min(1.6,rep+(lost>3?-.04:.02)+(p>2?-.02:0)));log.push(prof);sfx(prof>0?'ding':'eh');d++;
-el.innerHTML='<div class="card pop"><b>Day '+d+' results</b><p>Demand: '+dem+' · Sold: '+sold+' of '+c+'<br>Sales $'+rev.toFixed(2)+' − costs $'+cost.toFixed(2)+'<br><b>'+(prof>=0?'Profit':'Loss')+': $'+Math.abs(prof).toFixed(2)+'</b></p>'+(lost>3?'<p class="mut">'+lost+' thirsty customers left empty-handed.</p>':'')+(c-sold>c*.4&&c>10?'<p class="mut">You made too many cups. Leftovers go to waste.</p>':'')+'<button class="p" id="nx">'+(d>=14?'See final score':'Next day')+'</button></div>';$('#nx').onclick=function(){d>=14?fin():plan()}}}
-function fin(){var pr=cash-20;if(cash>sv.best){sv.best=cash;S.set('lem',sv)}P.xp+=Math.max(0,Math.round(pr/2));saveP();sfx(pr>0?'win':'lose');el.innerHTML='<div class="card pop" style="text-align:center"><div class="big">$'+cash.toFixed(2)+'</div><p>'+(pr>=0?'Profit':'Loss')+': $'+Math.abs(pr).toFixed(2)+' over 14 days</p><button class="p" id="ag">Play again</button> <button class="s" id="mn">Menu</button></div>';$('#ag').onclick=function(){run(k)};$('#mn').onclick=menu}
-plan()}
+register({id:'lemonade',title:'Lemonade Stand',dept:'simulators',emoji:'🍋',c:['#facc15','#2eb872'],blurb:'Run a stand for 1 month to 1 year. Real calendar, seasons, events, upgrades.',how:'Pick a challenge length (1 month, 3 months, 6 months or 1 year) and a start season. Each day you see the date, a forecast (about 80% reliable), and any event. Choose cups, price, recipe and ads. Customers depend on temperature, weather, weekends, holidays, summer break, reputation and your price. Unsold cups spoil unless you buy a cooler. Spend profits on upgrades like employees (more capacity), a billboard or a prime corner. Use ▶ to run several days at once: it picks cups from the forecast and pauses when an event is coming. The archive gives everyone the same weather and events.',
+mount:function(el){var sv=S.get('lem2',{best:{}}),RUN='lem:run',MS=864e5,TB=[38,42,52,62,72,82,87,85,77,65,52,41],
+CD={sunny:['☀️ Sunny',1.15],cloudy:['⛅ Cloudy',1],rain:['🌧️ Rainy',.5],storm:['⛈️ Thunderstorm',.2],snow:['❄️ Snow',.3]},
+EVT=[['fair','🎪 Street fair nearby: +50% customers'],['road','🚧 Road closed: −30% customers'],['viral','📱 Your stand went viral: +80% for 2 days'],['rival','🥤 A rival stand opened: −20% for 5 days'],['spike','🍋 Lemon shortage: cups cost 50% more today'],['sale','🛒 Wholesale sale: cups cost 30% less today'],['inspect','🧑‍⚖️ Health inspector: $15 fine unless licensed'],['game','🏟️ Big game in town: +40% customers'],['rave','⭐ A food blogger raves about you: reputation up'],['broke','🔧 Your pitcher broke: $8 to replace']],
+UP=[['bill','🪧 Billboard',150,'+15% customers'],['prime','📍 Prime corner',300,'+25% customers'],['cool','❄️ Cooler',100,'Keeps half of unsold cups for tomorrow'],['shade','⛱️ Umbrella & seats',80,'+10% customers at 75°F+'],['social','📱 Social media',50,'Ads work 50% better'],['lic','📜 Business license',60,'No more inspector fines'],['straw','🍓 Strawberry flavor',90,'+10% customers at 70°F+']],
+REC=[['Basic (30¢/cup)',0,1,0],['Good (40¢/cup)',.1,1.08,.005],['Premium (55¢/cup)',.25,1.18,.012]],SEAS=['Winter','Winter','Spring','Spring','Spring','Summer','Summer','Summer','Autumn','Autumn','Autumn','Winter'];
+function fmt(dt){return dt.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}
+function m$(v){return(v<0?'−$':'$')+Math.abs(v).toFixed(2)}
+function DD(g,i){var r=rng(seed('lem2:'+g.seed+':'+i)),dt=new Date(g.start+i*MS),m=dt.getMonth(),dy=dt.getDate(),t=Math.round(TB[m]+(TB[(m+1)%12]-TB[m])*(dy/30)+(r()-.5)*22),u=r(),c=t<=32&&u<.55?'snow':u<.5?'sunny':u<.75?'cloudy':u<.92?'rain':'storm',ev=r()<.22?EVT[Math.floor(r()*EVT.length)][0]:'',n=.9+r()*.2,ft=t+Math.round((r()-.5)*8),fc=r()<.8?c:['sunny','cloudy','rain'][Math.floor(r()*3)],h=m===6&&dy===4?['🎆 Independence Day',1.5]:m===9&&dy===31?['🎃 Halloween',1.25]:m===11&&dy===25?['🎄 Christmas',.5]:m===1&&dy===14?['❤️ Valentine’s Day',1.1]:null;
+return{dt:dt,t:t,c:c,ft:ft,fc:fc,ev:ev,n:n,dow:dt.getDay(),m:m,h:h,sum:(m===5&&dy>=15)||m===6||(m===7&&dy<=20)}}
+function tf(t){return t<40?.25:t<55?.5:t<70?.85:t<80?1.2:t<90?1.6:1.9}
+function begin(g,D){if(g.evd!==g.d){g.evd=g.d;if(D.ev==='viral')g.ev.push({t:'viral',l:2});if(D.ev==='rival')g.ev.push({t:'rival',l:5})}}
+function dm(g,D,p,ad,rc,fc){var t=fc?D.ft:D.t,c=fc?D.fc:D.c,x=40*tf(t)*CD[c][1]*(D.dow%6===0?1.25:D.sum?1.15:1)*(D.h?D.h[1]:1)*(D.ev==='fair'?1.5:D.ev==='road'?.7:D.ev==='game'?1.4:1)*(1+ad*.09*(g.u.social?1.5:1))*g.rep*Math.max(.05,1.5-p*.55)*(g.u.bill?1.15:1)*(g.u.prime?1.25:1)*(g.u.shade&&t>=75?1.1:1)*(g.u.straw&&t>=70?1.1:1)*REC[rc][2]*(fc?1:D.n);g.ev.forEach(function(e){if(e.l>0)x*=e.t==='viral'?1.8:.8});return x}
+function cpc(D,rc){return(.3+REC[rc][1])*(D.m>=5&&D.m<=7?.95:SEAS[D.m]==='Winter'?1.25:1)*(D.ev==='spike'?1.5:D.ev==='sale'?.7:1)}
+function cap(g){return 60+40*(g.u.emp||0)}
+function sim(g,D,cups,p,ad,rc){begin(g,D);var cp=cap(g),dem=Math.round(dm(g,D,p,ad,rc,false)),av=cups+g.inv,sold=Math.min(av,dem,cp),lost=Math.max(0,Math.min(dem,cp)-av),left=av-sold,keep=g.u.cool?Math.floor(left/2):0,cost=cups*cpc(D,rc)+ad,wage=8*(g.u.emp||0),fee=(D.ev==='inspect'&&!g.u.lic?15:0)+(D.ev==='broke'?8:0),pr=sold*p-cost-wage-fee;
+g.inv=keep;g.cash+=pr;g.rev+=sold*p;g.rep=Math.max(.6,Math.min(1.6,g.rep+(lost>3?-.04:.02)+(p>2.5?-.02:0)+REC[rc][3]+(D.ev==='rave'?.15:0)));g.ev.forEach(function(e){e.l--});g.ev=g.ev.filter(function(e){return e.l>0});g.log.push(g.cash);g.d++;return{D:D,dem:dem,sold:sold,lost:lost,spoil:left-keep,keep:keep,cost:cost,wage:wage,fee:fee,pr:pr,cups:cups,cp:cp}}
+function worth(g){var u=0;UP.forEach(function(x){if(g.u[x[0]])u+=x[2]/2});u+=(g.u.emp||0)*70;return g.cash+u-20*g.loans}
+function save(g){S.set(RUN,g)}
+function menu(){var g=S.get(RUN,null),b=sv.best;el.innerHTML='<div class="card"><label>Challenge<select id="ln"><option value="30">1 month (30 days)</option><option value="90">3 months (90 days)</option><option value="180">6 months (180 days)</option><option value="365">1 year (365 days)</option></select></label><label>Start in<select id="st"><option value="r">Random season</option><option value="2">Spring (Mar 1)</option><option value="5">Summer (Jun 1)</option><option value="8">Autumn (Sep 1)</option><option value="11">Winter (Dec 1)</option></select></label><p class="mut">Best net worth: '+[30,90,180,365].map(function(l){return l+'d '+(b[l]!==undefined?'$'+b[l].toFixed(0):'–')}).join(' · ')+'</p><button class="p" id="go">Open for business</button> '+(g?'<button class="s" id="rs">Resume ('+(g.d+1>g.len?g.len:g.d+1)+'/'+g.len+' days)</button>':'')+'</div>';
+$('#go').onclick=function(){var s=$('#st').value,y=new Date().getFullYear(),mo=s==='r'?Math.floor(Math.random()*12):+s;run({seed:Math.random().toString(36).slice(2),len:+$('#ln').value,start:new Date(y,mo,1,12).getTime(),k:0})};if(g)$('#rs').onclick=function(){plan(g)};
+addArc(el,'lem2',30,function(k){var r=rng(seed('lem2a:'+k));run({seed:'a'+k,len:30,start:new Date(2026,Math.floor(r()*12),1+Math.floor(r()*20),12).getTime(),k:k})},menu,'Lemonade Stand archive')}
+function run(o){var g={seed:o.seed,len:o.len,start:o.start,k:o.k,d:0,cash:40,rep:1,inv:0,u:{},ev:[],log:[40],rev:0,loans:0,evd:-1,s:{c:40,p:100,a:0,r:0}};plan(g)}
+function plan(g){if(g.d>=g.len)return fin(g);if(g.cash<2&&!g.inv){g.cash+=20;g.loans++}var D=DD(g,g.d),CP=cap(g),s=g.s,ev=EVT.filter(function(e){return e[0]===D.ev})[0],o3='';begin(g,D);save(g);
+for(var j=1;j<=3&&g.d+j<g.len;j++){var N=DD(g,g.d+j);o3+='<span style="margin-right:10px">'+fmt(N.dt).split(',')[0]+' '+N.ft+'°'+CD[N.fc][0].split(' ')[0]+'</span>'}
+el.innerHTML='<div class="mut" style="display:flex;justify-content:space-between"><span>'+fmt(D.dt)+' · '+SEAS[D.m]+' · Day '+(g.d+1)+'/'+g.len+(g.k?' · #'+g.k:'')+'</span><b>💵 '+m$(g.cash)+'</b></div><div class="card"><div style="font-size:24px">'+CD[D.fc][0]+' · '+D.ft+'°F</div><small class="mut">Forecast, about 80% reliable. Next days: '+o3+'</small>'+(D.h?'<div>'+D.h[0]+'</div>':'')+(ev?'<div><b>'+ev[1]+'</b></div>':'')+(D.sum&&!D.h?'<small class="mut">Summer break: more kids around.</small>':'')+'<p class="mut" style="margin:6px 0 0">Reputation '+Math.round(g.rep*100)+'% · Capacity '+CP+' cups · Cups in cooler '+g.inv+' · Employees '+(g.u.emp||0)+(g.loans?' · Grandma loans '+g.loans:'')+'</p></div><div class="card"><label>Cups to make: <b id="vc"></b><input type="range" id="c" min="0" max="'+CP+'" step="5"></label><label>Price per cup: <b id="vp"></b><input type="range" id="p" min="25" max="400" step="25"></label><label>Ad budget: <b id="va"></b><input type="range" id="a" min="0" max="15"></label><label>Recipe<select id="r">'+REC.map(function(x,i){return'<option value="'+i+'">'+x[0]+'</option>'}).join('')+'</select></label><p class="mut" id="cost"></p><button class="p" id="go">Open the stand</button> <button class="s" id="r3">▶ 3 days</button> <button class="s" id="r7">▶ 7 days</button></div><p><button class="s" id="sh">🛒 Upgrades</button> <button class="s" id="ex">Save & exit</button></p><div id="shop"></div>';
+$('#c').value=Math.min(s.c,CP);$('#p').value=s.p;$('#a').value=s.a;$('#r').value=s.r;
+function vals(){return{c:+$('#c').value,p:+$('#p').value,a:+$('#a').value,r:+$('#r').value}}
+function upd(){var v=vals(),pp=v.p/100,cost=v.c*cpc(D,v.r)+v.a,est=Math.round(dm(g,D,pp,v.a,v.r,true));g.s=v;$('#vc').textContent=v.c;$('#vp').textContent='$'+pp.toFixed(2);$('#va').textContent='$'+v.a;$('#cost').textContent='Cost today $'+cost.toFixed(2)+' (cups '+cpc(D,v.r).toFixed(2)+' each)'+(cost>g.cash?' · not enough cash':'')+' · Forecast demand ≈ '+est+' cups';$('#go').disabled=cost>g.cash}
+['c','p','a','r'].forEach(function(x){$('#'+x).oninput=upd});upd();
+$('#go').onclick=function(){var v=vals(),r=sim(g,D,v.c,v.p/100,v.a,v.r);sfx(r.pr>0?'ding':'eh');show([r],g)};
+function auto(n){var rs=[],v=vals(),pp=v.p/100,why='';for(var i=0;i<n&&g.d<g.len;i++){var X=DD(g,g.d);if(g.cash<2&&!g.inv){g.cash+=20;g.loans++}if(i&&X.ev&&X.ev!=='rave'&&X.ev!=='broke'&&X.ev!=='inspect'){why='Paused: '+EVT.filter(function(e){return e[0]===X.ev})[0][1];break}begin(g,X);var est=dm(g,X,pp,v.a,v.r,true),c=Math.max(0,Math.min(cap(g),Math.round(est*.92))-g.inv),k=cpc(X,v.r);if(c*k+v.a>g.cash)c=Math.max(0,Math.floor((g.cash-v.a)/k));rs.push(sim(g,X,c,pp,v.a,v.r))}sfx('ding');show(rs,g,why)}
+$('#r3').onclick=function(){auto(3)};$('#r7').onclick=function(){auto(7)};$('#ex').onclick=function(){save(g);menu()};
+$('#sh').onclick=function(){var h='<div class="card"><b>Upgrades</b>';var ec=g.u.emp||0;h+='<p>🧑‍🍳 Employee ('+ec+'/2): +40 cups capacity, $8/day. '+(ec<2?'<button class="s" data-u="emp">Hire $'+(ec?160:120)+'</button>':'✓ Max')+(ec?' <button class="s" data-u="fire">Let one go</button>':'')+'</p>';UP.forEach(function(x){h+='<p>'+x[1]+': '+x[3]+'. '+(g.u[x[0]]?'✓ Owned':'<button class="s" data-u="'+x[0]+'">Buy $'+x[2]+'</button>')+'</p>'});$('#shop').innerHTML=h+'</div>';[].forEach.call(el.querySelectorAll('[data-u]'),function(b){b.onclick=function(){var k=b.dataset.u;if(k==='fire'){g.u.emp--;if(!g.u.emp)delete g.u.emp;plan(g);$('#sh').click();return}var cost=k==='emp'?(g.u.emp?160:120):UP.filter(function(x){return x[0]===k})[0][2];if(g.cash<cost){sfx('eh');b.textContent='Need $'+cost;return}g.cash-=cost;g.u[k]=k==='emp'?(g.u.emp||0)+1:1;sfx('win');plan(g);$('#sh').click()}})}}
+function show(rs,g,why){var L=rs[rs.length-1],tot=rs.reduce(function(a,r){return a+r.pr},0),D=L.D;el.innerHTML='<div class="card pop"><b>'+(rs.length>1?rs.length+' days played · total '+m$(tot):fmt(D.dt)+' results')+'</b>'+(why?'<p class="mut">'+why+'</p>':'')+'<p>Weather: '+CD[D.c][0]+' '+D.t+'°F'+(D.ev?' · '+EVT.filter(function(e){return e[0]===D.ev})[0][1]:'')+'<br>Customers wanted '+L.dem+' · Sold '+L.sold+' of '+(L.cups+0)+' made (+'+(L.sold-Math.min(L.sold,L.cups))+' from cooler)<br>Costs '+m$(L.cost)+(L.wage?' · Wages '+m$(L.wage):'')+(L.fee?' · Fees '+m$(L.fee):'')+'<br><b>'+(L.pr>=0?'Profit ':'Loss ')+m$(Math.abs(L.pr))+'</b></p>'+(L.lost>3?'<p class="mut">'+L.lost+' customers left empty-handed (capacity '+L.cp+').</p>':'')+(L.spoil>0?'<p class="mut">'+L.spoil+' cups spoiled.</p>':'')+(rs.length>1?'<small class="mut">'+rs.map(function(r){return fmt(r.D.dt).split(',')[0]+' '+m$(r.pr)}).join(' · ')+'</small>':'')+'<p><button class="p" id="nx">'+(g.d>=g.len?'See final score':'Next day')+'</button></p></div>';$('#nx').onclick=function(){plan(g)}}
+function fin(g){var nw=worth(g),pr=nw-40,b=sv.best;if(b[g.len]===undefined||nw>b[g.len]){b[g.len]=nw;S.set('lem2',sv)}S.set(RUN,null);P.xp+=Math.max(0,Math.round(pr/20));saveP();sfx(pr>0?'win':'lose');
+var mx=Math.max.apply(null,g.log),mn=Math.min.apply(null,g.log),W=300,H=90,pts=g.log.map(function(v,i){return(i/(g.log.length-1||1)*W).toFixed(1)+','+(H-(v-mn)/((mx-mn)||1)*H).toFixed(1)}).join(' '),days=g.log.length-1,best=0,bi=0;g.log.forEach(function(v,i){if(i&&v-g.log[i-1]>best){best=v-g.log[i-1];bi=i}});
+var grade=pr>g.len*40?'🏆 Lemonade tycoon':pr>g.len*20?'🥇 Thriving business':pr>g.len*8?'👍 Solid stand':pr>0?'🍋 Small profit':'🌧️ Rough season';
+el.innerHTML='<div class="card pop" style="text-align:center"><div class="big">'+m$(nw)+'</div><b>'+grade+'</b><p class="mut">Net worth after '+days+' days ('+(pr>=0?'+':'')+m$(pr)+' vs your $40 start). Cash '+m$(g.cash)+'. Revenue '+m$(g.rev)+'. Best day +'+m$(best)+' ('+fmt(new Date(g.start+(bi-1)*MS))+'). Upgrades: '+(Object.keys(g.u).length?Object.keys(g.u).join(', '):'none')+(g.loans?'. Grandma loans: '+g.loans:'')+'.</p><svg viewBox="-4 -4 '+(W+8)+' '+(H+8)+'" style="width:100%;max-width:420px" role="img" aria-label="Cash over time"><polyline fill="none" stroke="#2eb872" stroke-width="2" points="'+pts+'"/></svg><p><button class="p" id="ag">Play again</button></p></div>';$('#ag').onclick=menu}
 menu()}});
 
 // ===== Jeopardy-style board =====
@@ -1730,6 +1799,91 @@ Animal Groups|A group of lions is called this|Pride|A pride
 Animal Groups|A baby kangaroo is called this|Joey|
 Animal Groups|A group of crows is called this|Murder|A murder
 Animal Groups|A group of owls is called this, like a legislature|Parliament|A parliament
+TikTok and Social|This app owned by ByteDance is known for short vertical videos|TikTok|
+TikTok and Social|In 2023 Twitter was renamed this single letter|X|
+TikTok and Social|This Meta-owned app popularized Stories, a feature first made famous by Snapchat|Instagram|
+TikTok and Social|Mark Zuckerberg launched Facebook in 2004 from a dorm at this university|Harvard|
+TikTok and Social|In 2012 this South Korean artist's Gangnam Style became the first video to reach one billion YouTube views|Psy|
+Pop Stars|Her record-breaking Eras Tour ran from 2023 to 2024|Taylor Swift|Swift
+Pop Stars|Her debut album Sour included the hit drivers license|Olivia Rodrigo|Rodrigo
+Pop Stars|Born Stefani Germanotta, this singer once wore a dress made of meat|Lady Gaga|Gaga
+Pop Stars|This Canadian rapper's 2018 album Scorpion included In My Feelings|Drake|
+Pop Stars|Beyoncé's 2016 visual album is named for this citrus-based drink|Lemonade|
+Anime|In this series, Luffy sets out to become King of the Pirates|One Piece|
+Anime|Goku is the hero of this franchise|Dragon Ball|Dragon Ball Z
+Anime|In Attack on Titan, huge walls protect humanity from these giants|Titans|Titan
+Anime|This Studio Ghibli film won the Oscar for Best Animated Feature in 2003|Spirited Away|
+Anime|Light Yagami finds a notebook that kills anyone whose name is written in it in this series|Death Note|
+Streaming Shows|In Squid Game, players compete in deadly versions of children's games in this country|South Korea|Korea
+Streaming Shows|The Upside Down appears in this Netflix series set in Hawkins, Indiana|Stranger Things|
+Streaming Shows|This Disney+ series follows a bounty hunter who protects Grogu|The Mandalorian|Mandalorian
+Streaming Shows|This HBO drama about the Roy family's media empire ended in 2023|Succession|
+Streaming Shows|Walter White teaches chemistry before turning to making meth in this AMC show|Breaking Bad|
+Gaming Culture|In this game you build with blocks and fight Creepers|Minecraft|
+Gaming Culture|This battle royale game has V-Bucks and Tilted Towers|Fortnite|
+Gaming Culture|In Among Us, the players secretly trying to sabotage the crew are called this|Impostors|Imposter;Impostor
+Gaming Culture|Link is the hero of this Nintendo series, set in the kingdom of Hyrule|The Legend of Zelda|Zelda;Legend of Zelda
+Gaming Culture|This 2018 Rockstar western follows Arthur Morgan and the Van der Linde gang|Red Dead Redemption 2|Red Dead;RDR2
+Memes and Internet|This Shiba Inu is the face of a famous meme and a cryptocurrency|Doge|
+Memes and Internet|Clicking a link and getting a surprise Rick Astley video is called getting this|Rickrolled|Rickroll
+Memes and Internet|This site calls itself the front page of the internet|Reddit|
+Memes and Internet|This free online encyclopedia, launched in 2001, is written by volunteers|Wikipedia|
+Memes and Internet|Tim Berners-Lee invented this system of linked pages at CERN in 1989|World Wide Web|The Web;WWW;Web
+Pixar|This film features the cowboy Woody and the space ranger Buzz Lightyear|Toy Story|
+Pixar|In Finding Nemo, Dory is this type of blue fish|Blue tang|Tang
+Pixar|Joy, Sadness, Anger, Disgust and this emotion live in Riley's head in Inside Out|Fear|
+Pixar|This 2017 Pixar film celebrates the Day of the Dead in Mexico|Coco|
+Pixar|In this 2008 film, a lonely robot cleans up an abandoned Earth|WALL-E|Wall E;WALLE
+Marvel Movies|Peter Parker is this web-slinging hero|Spider-Man|Spiderman
+Marvel Movies|Thanos collects these six stones to wipe out half of all life|Infinity Stones|Infinity Gems
+Marvel Movies|Wakanda is the home of this king and hero|Black Panther|
+Marvel Movies|This actor played Tony Stark in the Marvel films|Robert Downey Jr.|Robert Downey;RDJ
+Marvel Movies|This 2008 film launched the Marvel Cinematic Universe|Iron Man|
+Hard Capitals|This city is the capital of Japan|Tokyo|
+Hard Capitals|This city is the capital of Morocco, not Casablanca|Rabat|
+Hard Capitals|This planned city replaced Lagos as Nigeria's capital in 1991|Abuja|
+Hard Capitals|Myanmar's capital since 2006 is this city|Naypyidaw|Nay Pyi Taw
+Hard Capitals|Thimphu is the capital of this Himalayan kingdom, the only country that measures Gross National Happiness|Bhutan|
+Chemistry|The chemical symbol for gold|Au|
+Chemistry|Humans need to breathe this gas|Oxygen|
+Chemistry|This is the only metal that is liquid at room temperature|Mercury|
+Chemistry|This lightest element has atomic number 1|Hydrogen|
+Chemistry|This gas makes up about 78 percent of Earth's atmosphere|Nitrogen|
+Inventors|This American developed a practical light bulb and owned over 1,000 patents|Thomas Edison|Edison
+Inventors|He patented the telephone in 1876|Alexander Graham Bell|Bell;Graham Bell
+Inventors|These two brothers made the first powered airplane flight in 1903|Wright brothers|The Wright Brothers;Wright
+Inventors|He introduced movable-type printing to Europe around 1440|Johannes Gutenberg|Gutenberg
+Inventors|This inventor of the AC induction motor has an electric car company named after him|Nikola Tesla|Tesla
+US Presidents|He was the first president|George Washington|Washington
+US Presidents|He led the nation through the Civil War|Abraham Lincoln|Lincoln
+US Presidents|He launched the New Deal during the Great Depression|Franklin D. Roosevelt|FDR;Franklin Roosevelt;Roosevelt
+US Presidents|He is the only president to have resigned from office|Richard Nixon|Nixon
+US Presidents|At 43 he became the youngest person ever elected president|John F. Kennedy|JFK;Kennedy
+Wars and Battles|This 1861 to 1865 conflict pitted the Union against the Confederacy|Civil War|American Civil War
+Wars and Battles|Napoleon met his final defeat at this 1815 battle in Belgium|Waterloo|Battle of Waterloo
+Wars and Battles|The D-Day landings in 1944 took place on the beaches of this region of France|Normandy|
+Wars and Battles|The 1066 battle that led to the Norman conquest of England|Battle of Hastings|Hastings
+Wars and Battles|In 1453 the Ottomans conquered this city, ending the Byzantine Empire|Constantinople|Istanbul
+Books and Authors|Katniss Everdeen fights in the Games in this series|The Hunger Games|Hunger Games
+Books and Authors|Percy Jackson is the son of this Greek god of the sea|Poseidon|
+Books and Authors|He wrote The Fault in Our Stars|John Green|Green
+Books and Authors|She wrote Pride and Prejudice|Jane Austen|Austen
+Books and Authors|He wrote the novels 1984 and Animal Farm|George Orwell|Orwell
+Musicals|Lin-Manuel Miranda wrote and starred in this hit about a Founding Father|Hamilton|
+Musicals|Elphaba becomes the Wicked Witch of the West in this musical|Wicked|
+Musicals|This Disney musical about Simba became a Broadway hit|The Lion King|Lion King
+Musicals|Seasons of Love is from this 1996 rock musical|Rent|
+Musicals|A falling chandelier and a masked man haunt the Paris Opera in this musical|The Phantom of the Opera|Phantom of the Opera;Phantom
+Pokemon|This yellow electric mouse is Ash's partner|Pikachu|
+Pokemon|Fire-type starter of the Kanto region, with a flame on its tail|Charmander|
+Pokemon|Magikarp evolves into this fearsome Water and Flying type|Gyarados|
+Pokemon|The original Pokédex lists this many Pokémon|151|One hundred fifty-one
+Pokemon|This professor from Pallet Town gives new trainers their first Pokémon|Professor Oak|Oak;Samuel Oak
+World Languages|This language has the most native speakers in the world|Mandarin|Mandarin Chinese;Chinese
+World Languages|This is the main language of Brazil|Portuguese|
+World Languages|Konnichiwa is hello in this language|Japanese|
+World Languages|This language, written in Cyrillic, is the official language of Russia|Russian|
+World Languages|This ancient Roman language is still used for scientific names|Latin|
 FINAL|This Danish toy brick company’s name comes from 'leg godt,' meaning 'play well'|LEGO|Lego
 FINAL|The only letter that does not appear in any US state name|Q|The letter Q
 FINAL|The largest country in the world that lies entirely in the Southern Hemisphere|Australia|
@@ -1746,9 +1900,10 @@ var JEP=(function(){var m={},fin=[],cnt=0;JEP_RAW.trim().split('\n').forEach(fun
 function jn(v){v=String(v).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').replace(/&/g,' and ').replace(/[^a-z0-9.\s]/g,' ').replace(/\.(?!\d)/g,'');v=v.replace(/^(what|who|where|when)( is| are| was| were|s)? /,'').replace(/^(the|a|an) /,'');return v.replace(/\s+/g,' ').trim()}
 function jjudge(v,cl){var n=jn(v);if(!n)return false;var als=cl.al.map(jn).map(function(a){return a.replace(/^(the|a|an) /,'')});if(als.indexOf(n)>-1)return true;if(als.some(function(a){return a.length>=4&&(' '+n+' ').indexOf(' '+a+' ')>-1}))return true;return fz(n,[als]).i>-1}
 register({id:'jeopardy',title:'Jeopardy-style Board',dept:'game-shows',emoji:'🎯',c:['#2b4fd6','#7b3df5'],blurb:'Pick a category and value. Flags, shapes, slogans, sports, food and more.',how:'Pick a category and a dollar value, read the clue and type your answer. You do not need to say "What is". Right answers add the value, wrong answers subtract it. Pass if you do not know: no penalty. One hidden clue is a Daily Double where you set your own wager. After all 25 clues comes a Final clue with a wager. Play solo or pass the device with 2 to 4 players: a correct answer keeps control, a wrong answer or a pass hands control to the next player. Some clues show a country silhouette. Typos are forgiven. The archive gives everyone the same board for each number.',
-mount:function(el){var sv=S.get('jep',{best:0});
-function menu(){el.innerHTML='<div class="card"><label>Players<select id="np"><option value="1">1 (solo)</option><option value="2">2 players</option><option value="3">3 players</option><option value="4">4 players</option></select></label><p class="mut">'+JEP.cats.length+' categories · '+JEP.count+' clues · Daily Double and Final clue</p><p class="mut">Best solo score: $'+sv.best+'</p><button class="p" id="go">Start</button></div>';$('#go').onclick=function(){run(+$('#np').value)};addArc(el,'jep',30,function(k){run(1,k)},menu,'Jeopardy archive (solo board)')}
-function run(np,k){k=typeof k==='number'?k:0;var r=k?rng(seed('jep-arc:'+k)):Math.random,cats=shuf(JEP.cats,r).slice(0,5),used={},sc=[],cur=0,left=25,dd=Math.floor(r()*25),fin=shuf(JEP.fin,r)[0],i;for(i=0;i<np;i++)sc.push(0);
+mount:function(el){var sv=S.get('jep',{best:0}),npSel=1;
+function pickCats(r,k){var all=shuf(JEP.cats,r);if(k)return all.slice(0,5);var rc=S.get('jep:rc',[]);all.sort(function(a,b){return(rc.indexOf(a.n)>-1)-(rc.indexOf(b.n)>-1)});var c=all.slice(0,5);S.set('jep:rc',rc.concat(c.map(function(x){return x.n})).slice(-30));return c}
+function menu(){el.innerHTML='<div class="card"><label>Players<select id="np"><option value="1">1 (solo)</option><option value="2">2 players</option><option value="3">3 players</option><option value="4">4 players</option></select></label><p class="mut">'+JEP.cats.length+' categories · '+JEP.count+' clues · Daily Double and Final clue</p><p class="mut">Best solo score: $'+sv.best+'</p><button class="p" id="go">Start</button></div>';$('#np').value=npSel;$('#np').onchange=function(){npSel=+this.value;menu()};$('#go').onclick=function(){run(npSel)};addArc(el,'jep'+(npSel>1?npSel:''),30,function(k){run(npSel,k)},menu,'Jeopardy archive ('+(npSel>1?npSel+' players':'solo')+')')}
+function run(np,k){k=typeof k==='number'?k:0;var r=k?rng(seed('jep-arc:'+k)):Math.random,cats=pickCats(r,k),used={},sc=[],cur=0,left=25,dd=Math.floor(r()*25),fin=shuf(JEP.fin,r)[0],i;for(i=0;i<np;i++)sc.push(0);
 function nm(i){return np>1?'Player '+(i+1):'You'}
 function money(s){return(s<0?'-$':'$')+Math.abs(s)}
 function bar(){return'<div style="display:flex;gap:6px;margin-bottom:8px">'+sc.map(function(s,i){return'<div class="card" style="flex:1;padding:6px;text-align:center;margin:0;'+(np>1&&i===cur?'border:2px solid #ffd166':'')+'"><small>'+(np>1?'P'+(i+1):'Score')+'</small><br><b>'+money(s)+'</b></div>'}).join('')+'</div>'}
@@ -1862,7 +2017,20 @@ How much does the Earth weigh?|5.97e24|kg
 How many pages did the last print edition of the Encyclopaedia Britannica have?|32640|pages
 How many people live in Tokyo’s metropolitan area?|3.7e7|people
 How many Starbucks stores are there worldwide?|38000|stores
-How long are all the undersea internet cables combined?|1.4e6|km`;
+How long are all the undersea internet cables combined?|1.4e6|km
+How many average adults weigh as much as one African elephant (about 5,000 kg)?|70|people
+How many bananas (about 120 g each) weigh as much as one African elephant?|41667|bananas
+How many times does an average heart beat in one hour?|4200|beats
+How many Earths could fit inside the Sun by volume?|1300000|Earths
+How many seconds are in one year?|31536000|seconds
+How many blue whales (about 150 tonnes each) weigh as much as the Eiffel Tower (about 10,100 tonnes)?|67|whales
+How many pennies stacked on top of each other would reach the height of Mount Everest?|5800000|pennies
+How many ants (about 3 mg each) weigh as much as one adult human (70 kg)?|23000000|ants
+How many litres of blood does the human heart pump in one day?|7200|litres
+How many sheets of A4 paper stacked would reach the top of the Burj Khalifa (828 m)?|8280000|sheets
+How many minutes does sunlight take to reach Earth?|8.3|minutes
+How many hours of video are uploaded to YouTube every minute?|500|hours
+How many words are in the King James Bible?|783000|words`;
 var FQ=FQ_RAW.trim().split('\n').map(function(l){var p=l.split('|');return{q:p[0],a:+p[1],u:p[2]}});
 function fPn(v){v=String(v).toLowerCase().replace(/,/g,'').replace(/\s+/g,' ').trim();var m=v.match(/^(\d*\.?\d+(?:e[+-]?\d+)?)\s*(k|thousand|m|mil|million|b|bn|billion|t|trillion)?$/);if(!m)return NaN;var mul={k:1e3,thousand:1e3,m:1e6,mil:1e6,million:1e6,b:1e9,bn:1e9,billion:1e9,t:1e12,trillion:1e12}[m[2]]||1;return parseFloat(m[1])*mul}
 function fFmt(n){var sup={'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','-':'⁻','+':''};if(n>=1e15||(n<.001&&n>0)){var e=n.toExponential(2).split('e');return e[0].replace(/\.?0+$/,'')+' × 10'+e[1].split('').map(function(c){return sup[c]}).join('')}var sc=[[1e12,' trillion'],[1e9,' billion'],[1e6,' million']],i;for(i=0;i<3;i++)if(n>=sc[i][0]){var x=n/sc[i][0];return(x>=100?Math.round(x):+x.toPrecision(3))+sc[i][1]}if(n<1)return''+(+n.toPrecision(2));return Math.round(n*100)/100>=1e3?Math.round(n).toLocaleString('en-US'):''+(+n.toPrecision(5))}
@@ -1876,9 +2044,9 @@ function rate(a){return a<1.5?'🧙 Fermi-level wizard':a<3?'🎯 Sharp estimato
 function yday(){var d=new Date(today()+'T12:00:00');d.setDate(d.getDate()-1);return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
 function menu(){var t=today(),done=sv.d&&sv.d.date===t&&sv.d.g.length>=3;el.innerHTML='<div class="card"><b style="margin:0">Today’s Fermi</b><p class="mut" style="margin:4px 0 10px">'+(done?'Done! Your score: <b>'+fFac(sv.d.avg)+'×</b>':sv.d&&sv.d.date===t&&sv.d.g.length?'In progress ('+sv.d.g.length+'/3 answered)':'Three questions, one guess each.')+'</p><button class="p" id="go">'+(done?'See results':sv.d&&sv.d.date===t&&sv.d.g.length?'Continue':'Play today')+'</button></div><p class="mut">Best average: '+(sv.best?fFac(sv.best)+'×':'–')+' · Days played: '+sv.played+' · Streak: '+sv.streak+'</p>';$('#go').onclick=function(){daily()};addArc(el,'fm',30,function(k){play(arcQs(k),k,null)},menu,'Fermi archive')}
 function daily(){var t=today();if(!sv.d||sv.d.date!==t){sv.d={date:t,g:[],avg:0};S.set('fermi',sv)}play(dailyQs(),0,sv.d)}
-function play(qs,k,st){var g=st?st.g:[],i=g.length;if(i>=3)return result(qs,k,g,st);
-function ask(msg){el.innerHTML='<div class="mut" style="display:flex;justify-content:space-between"><span>Question '+(i+1)+' of 3'+(k?' · #'+k:'')+'</span><span>'+g.length+' answered</span></div><div class="card"><div style="font-size:19px;font-weight:600;line-height:1.35;margin:6px 0 12px">'+qs[i].q+'</div><p class="mut" style="margin:4px 0">Answer in <b>'+qs[i].u+'</b>. You can type 1.5 million, 2k or 4e9. One guess only!</p><input id="gi" inputmode="decimal" autocomplete="off" placeholder="Your estimate" aria-label="Your estimate"><p class="mut" style="color:#ef4444;margin:6px 0 0">'+(msg||'')+'</p><p><button class="p" id="gs">Lock in guess</button></p></div>';var inp=$('#gi');inp.focus();function sub(){var v=fPn(inp.value);if(!(v>0)||!isFinite(v)){sfx('eh');return ask('Enter a positive number, like 5000 or 2.5 million.')}g.push(v);if(st)S.set('fermi',sv);sfx('ding');reveal(i)}inp.onkeydown=function(e){if(e.key==='Enter')sub()};$('#gs').onclick=sub}
-function reveal(j){var a=qs[j].a,v=g[j],f=Math.max(v/a,a/v);el.innerHTML='<div class="card pop" style="text-align:center"><div class="mut">'+qs[j].q+'</div><p style="margin:10px 0 2px">You guessed <b>'+fFmt(v)+'</b> '+qs[j].u+'</p><p style="margin:2px 0">The answer is about <b>'+fFmt(a)+'</b> '+qs[j].u+'</p><div class="big" style="font-size:40px;margin:10px 0;color:'+(f<2?'#2eb872':f<10?'#eab308':'#ef4444')+'">'+fFac(f)+'×</div><p class="mut">'+(v>a?'Too high':v<a?'Too low':'Dead on')+' by a factor of '+fFac(f)+'</p><button class="p" id="nx">'+(j>=2?'See final score':'Next question')+'</button></div>';$('#nx').onclick=function(){j>=2?result(qs,k,g,st):play(qs,k,st)}}
+function play(qs,k,st,gg){var g=st?st.g:(gg||[]),i=g.length;if(i>=3)return result(qs,k,g,st);
+function ask(msg){el.innerHTML='<div class="mut" style="display:flex;justify-content:space-between"><span>Question '+(i+1)+' of 3'+(k?' · #'+k:'')+'</span><span>'+g.length+' answered</span></div><div class="card"><div style="font-size:19px;font-weight:600;line-height:1.35;margin:6px 0 12px">'+qs[i].q+'</div><p class="mut" style="margin:4px 0">Answer in <b>'+qs[i].u+'</b>. You can type 1.5 million, 2k or 4e9. One guess only!</p><input id="gi" inputmode="text" enterkeyhint="done" autocomplete="off" placeholder="Your estimate" aria-label="Your estimate"><p class="mut" style="color:#ef4444;margin:6px 0 0">'+(msg||'')+'</p><p><button class="p" id="gs">Lock in guess</button></p></div>';var inp=$('#gi');inp.focus();function sub(){var v=fPn(inp.value);if(!(v>0)||!isFinite(v)){sfx('eh');return ask('Enter a positive number, like 5000 or 2.5 million.')}g.push(v);if(st)S.set('fermi',sv);sfx('ding');reveal(i)}inp.onkeydown=function(e){if(e.key==='Enter')sub()};$('#gs').onclick=sub}
+function reveal(j){var a=qs[j].a,v=g[j],f=Math.max(v/a,a/v);el.innerHTML='<div class="card pop" style="text-align:center"><div class="mut">'+qs[j].q+'</div><p style="margin:10px 0 2px">You guessed <b>'+fFmt(v)+'</b> '+qs[j].u+'</p><p style="margin:2px 0">The answer is about <b>'+fFmt(a)+'</b> '+qs[j].u+'</p><div class="big" style="font-size:40px;margin:10px 0;color:'+(f<2?'#2eb872':f<10?'#eab308':'#ef4444')+'">'+fFac(f)+'×</div><p class="mut">'+(v>a?'Too high':v<a?'Too low':'Dead on')+' by a factor of '+fFac(f)+'</p><button class="p" id="nx">'+(j>=2?'See final score':'Next question')+'</button></div>';$('#nx').onclick=function(){j>=2?result(qs,k,g,st):play(qs,k,st,g)}}
 ask()}
 function result(qs,k,g,st){var fs=g.map(function(v,j){return Math.max(v/qs[j].a,qs[j].a/v)}),avg=fs.reduce(function(a,b){return a+b},0)/3;
 if(st&&!st.final){st.final=true;st.avg=avg;sv.played++;if(!sv.best||avg<sv.best)sv.best=avg;sv.streak=sv.last===yday()?sv.streak+1:1;sv.last=today();S.set('fermi',sv);P.xp+=Math.max(5,Math.round(40/Math.max(1,avg)));saveP();sfx(avg<10?'win':'lose')}else if(!st){sfx(avg<10?'win':'lose')}
@@ -1957,12 +2125,10 @@ function menu(){el.innerHTML='<div class="grid"><button class="card p" id="rn" s
 // ---------- views ----------
 // Skillion: reverse trivia. Row = accepted names (first is shown) | clues rarest -> most obvious
 var SKB=`ski resorts;skiing towns;places to ski;ski towns|Zermatt,Niseko,Courchevel,Whistler,Aspen
-planets;planets in the solar system|Neptune,Uranus,Mercury,Jupiter,Mars
 pizza toppings;things on pizza|Artichoke,Anchovies,Olives,Mushrooms,Pepperoni
 dog breeds;types of dog;breeds of dog|Vizsla,Basenji,Whippet,Beagle,Labrador
 currencies;money;world currencies|Kwacha,Zloty,Baht,Yen,Dollar
 pasta shapes;types of pasta;kinds of pasta|Orecchiette,Rigatoni,Farfalle,Penne,Spaghetti
-chess pieces|Rook,Bishop,Knight,Queen,King
 Greek gods;Greek goddesses;Greek deities;Olympians|Hestia,Hephaestus,Hermes,Poseidon,Zeus
 gemstones;gems;precious stones;jewels|Tanzanite,Peridot,Topaz,Sapphire,Diamond
 martial arts;fighting styles;combat sports|Capoeira,Krav Maga,Aikido,Judo,Karate
@@ -1970,7 +2136,6 @@ cheeses;types of cheese|Taleggio,Havarti,Gruyere,Brie,Cheddar
 shades of blue;blue colors;types of blue|Cerulean,Cobalt,Teal,Turquoise,Navy
 capital cities in Europe;European capitals|Vaduz,Ljubljana,Lisbon,Berlin,Paris
 dances;types of dance;dance styles|Mazurka,Foxtrot,Flamenco,Tango,Salsa
-big cats;wild cats;felines|Caracal,Ocelot,Cheetah,Tiger,Lion
 musical instruments;instruments|Theremin,Oboe,Cello,Drums,Guitar
 NFL teams;football teams|Jaguars,Titans,Ravens,Packers,Cowboys
 clouds;types of cloud;cloud types|Lenticular,Nimbostratus,Cirrus,Stratus,Cumulus
@@ -1984,7 +2149,6 @@ Olympic sports;Olympics events;summer sports|Modern pentathlon,Dressage,Fencing,
 car brands;car makers;car companies|Koenigsegg,Skoda,Mazda,Honda,Toyota
 trees;types of tree|Baobab,Sycamore,Willow,Pine,Oak
 spices;seasonings|Sumac,Cardamom,Turmeric,Paprika,Cinnamon
-card games|Canasta,Cribbage,Rummy,Blackjack,Poker
 Shakespeare plays;plays by Shakespeare|Cymbeline,Coriolanus,Othello,Macbeth,Romeo and Juliet
 deserts|Namib,Atacama,Mojave,Gobi,Sahara
 board games;tabletop games|Carcassonne,Backgammon,Cluedo,Scrabble,Monopoly
@@ -2005,10 +2169,8 @@ soccer positions;football positions|Sweeper,Winger,Midfielder,Defender,Goalkeepe
 nuts;types of nut|Brazil nut,Macadamia,Pecan,Cashew,Almond
 monkeys and apes;primates|Tamarin,Mandrill,Gibbon,Orangutan,Gorilla
 African countries;countries in Africa|Eritrea,Botswana,Senegal,Kenya,Egypt
-shapes;geometric shapes;polygons|Rhombus,Trapezoid,Hexagon,Triangle,Square
 fonts;typefaces|Garamond,Futura,Verdana,Helvetica,Times New Roman
 herbs;cooking herbs|Lovage,Tarragon,Thyme,Parsley,Basil
-poker hands;hands in poker|High card,Two pair,Straight,Full house,Royal flush
 space agencies|CNSA,ISRO,JAXA,ESA,NASA
 baseball terms;words used in baseball|Balk,Bunt,Shortstop,Strikeout,Home run
 spiders;types of spider|Huntsman,Orb weaver,Wolf spider,Tarantula,Black widow
@@ -2017,9 +2179,7 @@ apple varieties;types of apple|Braeburn,Jonagold,Honeycrisp,Gala,Granny Smith
 Italian cities;cities in Italy|Perugia,Bologna,Florence,Venice,Rome
 snakes;types of snake|Taipan,Boomslang,Anaconda,Python,Cobra
 mythical creatures;legendary creatures;mythical beasts|Basilisk,Griffin,Phoenix,Mermaid,Dragon
-swimming strokes|Sidestroke,Butterfly,Backstroke,Breaststroke,Freestyle
 boats;ships;watercraft|Coracle,Catamaran,Gondola,Kayak,Canoe
-winter sports|Skeleton,Luge,Curling,Snowboarding,Skiing
 bones;bones in the body|Stapes,Scapula,Patella,Femur,Skull
 Japanese words used in English;Japanese words|Tsundoku,Bonsai,Origami,Karaoke,Sushi
 berries;types of berry|Cloudberry,Gooseberry,Cranberry,Blueberry,Strawberry
@@ -2038,15 +2198,12 @@ phobias;fears|Trypophobia,Glossophobia,Agoraphobia,Claustrophobia,Arachnophobia
 South American countries;countries in South America|Suriname,Uruguay,Bolivia,Argentina,Brazil
 kitchen tools;kitchen utensils|Mandoline,Zester,Colander,Whisk,Spatula
 birds of prey;raptors|Merlin,Osprey,Condor,Falcon,Eagle
-Disney princesses|Merida,Tiana,Mulan,Ariel,Cinderella
 famous painters;artists;painters|Vermeer,Caravaggio,Monet,Van Gogh,Picasso
 composers;classical composers|Sibelius,Dvorak,Vivaldi,Beethoven,Mozart
 fish;types of fish|Barramundi,Halibut,Trout,Tuna,Salmon
 US states;American states|Delaware,Nebraska,Oregon,Texas,California
 moons;moons in the solar system|Phobos,Callisto,Europa,Titan,The Moon
-vehicles with wheels;wheeled vehicles|Penny farthing,Rickshaw,Tractor,Bicycle,Car
 garden tools;gardening tools|Dibber,Secateurs,Trowel,Rake,Shovel
-dog commands;dog tricks|Heel,Fetch,Roll over,Stay,Sit
 tennis grand slam cities and venues;tennis venues;tennis grand slams|Melbourne Park,Flushing Meadows,Roland Garros,US Open,Wimbledon
 Mexican food;Mexican dishes|Pozole,Tamale,Quesadilla,Burrito,Taco
 famous bridges;bridges|Rialto,Ponte Vecchio,Brooklyn,Tower,Golden Gate
@@ -2054,44 +2211,189 @@ rodents|Agouti,Capybara,Chinchilla,Hamster,Mouse
 programming languages;coding languages|Haskell,Rust,Ruby,Java,Python
 wizards;fictional wizards;famous wizards|Radagast,Saruman,Merlin,Gandalf,Harry Potter
 footwear;types of shoe;shoes|Espadrille,Brogue,Loafer,Sandal,Sneaker
-weather;types of weather|Graupel,Sleet,Hail,Snow,Rain
 desserts;sweet dishes|Clafoutis,Baklava,Tiramisu,Cheesecake,Ice cream
 world religions;religions|Jainism,Sikhism,Judaism,Buddhism,Christianity
-keyboard keys;keys on a keyboard|Scroll lock,Caps lock,Backspace,Shift,Enter
-zodiac signs;star signs;astrology signs|Aquarius,Capricorn,Sagittarius,Scorpio,Leo
 British cities;cities in the UK;cities in England|Carlisle,Norwich,York,Manchester,London
-owls;types of owl|Boobook,Tawny,Great horned,Snowy,Barn`;
-var SKP=SKB.split('\n').map(function(l){var a=l.split('|');return{al:a[0].split(';'),c:a[1].split(',')}});
-function skN(v){return v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim().split(' ').filter(function(w){return!/^(a|an|the|of|in|to|that|are|for|and|famous|types?|kinds?|names?|list)$/.test(w)}).map(function(w){return w.replace(/ies$/,'y').replace(/(ch|sh|x)es$/,'$1').replace(/s$/,'')}).sort().join(' ')}
-function skOk(v,al){var n=skN(v);return!!n&&al.some(function(a){var t=skN(a);return n===t||(t.length>4&&lev(n,t)<=(t.length>9?2:1))})}
+owls;types of owl|Boobook,Tawny,Great horned,Snowy,Barn
+chess terms;chess|Zwischenzug,Fianchetto,Gambit,Castling,Checkmate
+Pixar films;Pixar movies|Luca,Onward,Coco,Up,Toy Story
+Nobel Prize categories;Nobel prizes|Physiology or Medicine,Economic Sciences,Literature,Chemistry,Peace
+constellations;constellation|Lacerta,Cassiopeia,Scorpius,Orion,Ursa Major
+Roman emperors;emperors of Rome|Elagabalus,Domitian,Hadrian,Nero,Augustus
+Beatles albums;albums by the Beatles|Rubber Soul,Revolver,Help,Abbey Road,Sgt Pepper
+US national parks;national parks|Congaree,Zion,Arches,Yosemite,Yellowstone
+Greek letters;letters of the Greek alphabet|Upsilon,Omicron,Lambda,Beta,Alpha
+types of rock;rocks|Gneiss,Obsidian,Basalt,Granite,Marble
+Italian car brands;Italian cars|Pagani,Maserati,Alfa Romeo,Lamborghini,Ferrari
+Harry Potter spells;spells|Alohomora,Riddikulus,Lumos,Expelliarmus,Avada Kedavra
+Lord of the Rings characters;Tolkien characters|Tom Bombadil,Boromir,Samwise,Frodo,Gandalf
+anime series;anime shows;anime|Mushishi,Cowboy Bebop,Death Note,Attack on Titan,Naruto
+pasta sauces;types of pasta sauce|Puttanesca,Arrabbiata,Carbonara,Bolognese,Alfredo
+rappers;hip hop artists|Mos Def,Nas,Eminem,Jay-Z,Drake
+Marvel heroes;Marvel superheroes;Avengers|Ant-Man,Hawkeye,Black Panther,Thor,Iron Man
+world languages;languages|Basque,Swahili,Hindi,Mandarin,English
+Olympic host cities;cities that hosted the Olympics|Antwerp,Sarajevo,Barcelona,Tokyo,London
+Formula 1 drivers;F1 drivers|Jenson Button,Kimi Raikkonen,Sebastian Vettel,Lewis Hamilton,Michael Schumacher
+Taylor Swift albums|Reputation,Folklore,Lover,1989,Fearless
+Studio Ghibli films;Ghibli films|Porco Rosso,Ponyo,Princess Mononoke,Howls Moving Castle,Spirited Away
+Minecraft mobs;mobs in Minecraft|Axolotl,Enderman,Piglin,Zombie,Creeper
+Pokemon;Pokemon characters|Wooper,Snorlax,Eevee,Charizard,Pikachu
+Super Mario characters;Mario characters|Birdo,Waluigi,Toad,Luigi,Mario
+NBA legends;basketball players|Dikembe Mutombo,Dirk Nowitzki,Magic Johnson,Kobe Bryant,Michael Jordan
+soccer clubs;football clubs|Ajax,Sevilla,Juventus,Barcelona,Real Madrid
+tennis players|Goran Ivanisevic,Andy Murray,Serena Williams,Rafael Nadal,Roger Federer
+philosophers;famous philosophers|Kierkegaard,Spinoza,Nietzsche,Plato,Socrates
+mathematicians;famous mathematicians|Ramanujan,Fermat,Euler,Pythagoras,Archimedes
+image file formats;image formats|TIFF,WebP,GIF,PNG,JPEG
+Shakespeare characters|Prospero,Puck,Ophelia,Hamlet,Romeo
+parts of a car;car parts|Camshaft,Alternator,Carburetor,Radiator,Engine
+glands;glands in the body|Pineal,Thyroid,Pituitary,Adrenal,Pancreas
+famous lakes;lakes|Baikal,Titicaca,Geneva,Victoria,Superior
+Mario Kart items;items in Mario Kart|Bullet Bill,Blooper,Blue Shell,Banana,Mushroom
+Disney villains|Hades,Jafar,Ursula,Scar,Maleficent
+Norse gods;gods of Norse mythology|Forseti,Heimdall,Loki,Odin,Thor
+US state capitals;state capitals|Pierre,Montpelier,Boise,Austin,Sacramento
+Canadian provinces;provinces of Canada|Prince Edward Island,Saskatchewan,Manitoba,Quebec,Ontario
+Spanish-speaking countries;countries where Spanish is spoken|Equatorial Guinea,Paraguay,Honduras,Argentina,Mexico
+Apple products|Vision Pro,HomePod,Apple Watch,iPad,iPhone
+YouTubers;YouTube channels|Dude Perfect,Markiplier,Kurzgesagt,PewDiePie,MrBeast
+social media apps;social networks|Bluesky,Tumblr,Pinterest,Snapchat,Instagram
+Dr Seuss books|Horton Hears a Who,Oh the Places Youll Go,Green Eggs and Ham,The Lorax,The Cat in the Hat
+Roald Dahl books|The Twits,Matilda,The BFG,James and the Giant Peach,Charlie and the Chocolate Factory
+sitcoms;TV sitcoms|Parks and Recreation,Arrested Development,Seinfeld,The Office,Friends
+wars;famous wars|Boer War,Crimean War,Korean War,Vietnam War,World War II
+Greek islands;islands of Greece|Milos,Naxos,Mykonos,Santorini,Crete
+airlines;airline companies|Ryanair,Qantas,Lufthansa,Delta,American Airlines
+fast food chains;fast food restaurants|Culvers,Five Guys,Taco Bell,Burger King,McDonalds
+breakfast cereals;cereals|Capn Crunch,Froot Loops,Lucky Charms,Cheerios,Corn Flakes
+shoe brands;sneaker brands|Asics,Puma,Converse,Adidas,Nike
+candy bars;chocolate bars|Butterfinger,Milky Way,Twix,Snickers,Kit Kat
+soft drinks;sodas|Mountain Dew,Dr Pepper,Sprite,Pepsi,Coca-Cola
+European rivers;rivers of Europe|Vistula,Elbe,Rhine,Danube,Thames
+types of tea;teas|Oolong,Matcha,Darjeeling,Earl Grey,Green tea
+poets;famous poets|Rilke,Neruda,Whitman,Dickinson,Shakespeare
+net sports;sports with a net|Sepak takraw,Pickleball,Badminton,Volleyball,Tennis
+yoga poses|Crow,Pigeon,Cobra,Childs pose,Downward dog
+Japanese cities;cities in Japan|Sapporo,Nagoya,Kyoto,Osaka,Tokyo`;
+var SKB2=`Pokemon types;types of Pokemon|Steel,Ghost,Psychic,Grass,Fire
+Harry Potter characters|Luna Lovegood,Dobby,Hagrid,Hermione,Harry Potter
+Hogwarts professors;Hogwarts teachers|Flitwick,Sprout,McGonagall,Snape,Dumbledore
+Avatar The Last Airbender characters|Toph,Zuko,Sokka,Katara,Aang
+Naruto characters|Rock Lee,Kakashi,Sasuke,Sakura,Naruto
+Spider-Man villains|Mysterio,Vulture,Doctor Octopus,Venom,Green Goblin
+Batman villains|Two-Face,Riddler,Penguin,Harley Quinn,Joker
+Star Wars characters|Greedo,Lando,Chewbacca,Yoda,Darth Vader
+Simpsons characters|Moe,Apu,Milhouse,Lisa,Homer
+SpongeBob characters|Plankton,Sandy,Squidward,Patrick,SpongeBob
+Marvel movies|Ant-Man and the Wasp,Thor Ragnarok,Black Panther,Iron Man,Avengers Endgame
+Roblox games|Tower of Hell,Jailbreak,Blox Fruits,Brookhaven,Adopt Me
+Zelda games;Legend of Zelda games|Majoras Mask,Wind Waker,Twilight Princess,Breath of the Wild,Ocarina of Time
+Nintendo consoles;Nintendo systems|Virtual Boy,Wii U,Game Boy,Nintendo Switch,Wii
+Premier League clubs;English football clubs|Brentford,Wolves,Aston Villa,Tottenham,Manchester United
+NFL quarterbacks|Joe Burrow,Lamar Jackson,Aaron Rodgers,Patrick Mahomes,Tom Brady
+MLB players;baseball players|Shohei Ohtani,Mike Trout,Aaron Judge,Derek Jeter,Babe Ruth
+golfers;professional golfers|Scottie Scheffler,Rory McIlroy,Phil Mickelson,Tiger Woods,Jack Nicklaus
+Olympic athletes|Allyson Felix,Simone Biles,Katie Ledecky,Usain Bolt,Michael Phelps
+Founding Fathers|John Jay,James Madison,Alexander Hamilton,Benjamin Franklin,George Washington
+ancient civilizations|Minoans,Mayans,Persians,Romans,Egyptians
+British monarchs;kings and queens of England|Edward the Confessor,Henry VIII,Elizabeth I,Queen Victoria,Elizabeth II
+UK prime ministers;British prime ministers|Neville Chamberlain,Clement Attlee,Tony Blair,Margaret Thatcher,Winston Churchill
+US cities;American cities|Boise,Pittsburgh,Seattle,Chicago,New York
+Australian cities;cities in Australia|Hobart,Adelaide,Perth,Melbourne,Sydney
+German cities;cities in Germany|Dresden,Cologne,Hamburg,Munich,Berlin
+French cities;cities in France|Strasbourg,Lyon,Nice,Marseille,Paris
+Spanish cities;cities in Spain|Zaragoza,Bilbao,Valencia,Barcelona,Madrid
+Chinese cities;cities in China|Chengdu,Shenzhen,Guangzhou,Shanghai,Beijing
+Indian cities;cities in India|Pune,Hyderabad,Kolkata,Mumbai,Delhi
+Brazilian cities;cities in Brazil|Curitiba,Salvador,Brasilia,Sao Paulo,Rio de Janeiro
+Canadian cities;cities in Canada|Halifax,Calgary,Vancouver,Montreal,Toronto
+Mexican cities;cities in Mexico|Puebla,Tijuana,Monterrey,Guadalajara,Mexico City
+African cities;cities in Africa|Dakar,Lagos,Nairobi,Johannesburg,Cairo
+organs;human organs|Spleen,Gallbladder,Pancreas,Liver,Heart
+vitamins|Vitamin K,Vitamin B12,Vitamin E,Vitamin D,Vitamin C
+small dog breeds;little dogs|Pomeranian,Chihuahua,Dachshund,Pug,Corgi
+cat breeds;breeds of cat|Maine Coon,Ragdoll,Bengal,Persian,Siamese
+horse breeds;breeds of horse|Clydesdale,Appaloosa,Mustang,Arabian,Thoroughbred
+ocean animals;sea creatures|Manta ray,Seahorse,Octopus,Dolphin,Shark
+birds;types of bird|Kookaburra,Toucan,Flamingo,Owl,Eagle
+reptiles|Gecko,Komodo dragon,Iguana,Crocodile,Turtle
+bears;types of bear|Sloth bear,Sun bear,Panda,Polar bear,Grizzly bear
+Cartoon Network shows|Courage the Cowardly Dog,Regular Show,Adventure Time,Ben 10,Teen Titans Go
+Nickelodeon shows|Zoey 101,Drake and Josh,Fairly OddParents,iCarly,SpongeBob
+Disney Channel shows|Gravity Falls,Phineas and Ferb,Lizzie McGuire,Hannah Montana,Wizards of Waverly Place
+K-pop groups;kpop groups|Stray Kids,Twice,Blackpink,Exo,BTS
+pop singers;pop stars|Dua Lipa,Olivia Rodrigo,Ariana Grande,Billie Eilish,Taylor Swift
+boy bands|New Kids on the Block,Jonas Brothers,NSYNC,Backstreet Boys,One Direction
+Disney songs|Remember Me,Under the Sea,How Far Ill Go,Circle of Life,Let It Go
+smartphone brands;phone brands|OnePlus,Xiaomi,Google Pixel,Samsung,Apple
+laptop brands|Razer,Acer,Lenovo,Dell,HP
+search engines|DuckDuckGo,Ecosia,Bing,Yahoo,Google
+web browsers;internet browsers|Brave,Opera,Firefox,Safari,Chrome
+AI chatbots;AI tools|Perplexity,Copilot,Gemini,Claude,ChatGPT
+operating systems|Ubuntu,Chrome OS,Linux,macOS,Windows
+puzzles;types of puzzle|Nonogram,Tangram,Jigsaw,Crossword,Sudoku
+pies;types of pie|Shoofly,Key lime,Pecan,Pumpkin,Apple
+ice cream flavors;flavors of ice cream|Rocky road,Pistachio,Cookie dough,Strawberry,Chocolate
+sandwiches;types of sandwich|Banh mi,Reuben,BLT,Club,Grilled cheese
+Indian dishes;Indian foods|Biryani,Samosa,Paneer tikka,Naan,Butter chicken
+Chinese dishes;Chinese foods|Mapo tofu,Peking duck,Dim sum,Fried rice,Chow mein
+Korean dishes;Korean foods|Bulgogi,Japchae,Tteokbokki,Bibimbap,Kimchi
+condiments;sauces|Sriracha,Tartar sauce,Mustard,Mayonnaise,Ketchup
+cookies;types of cookie|Snickerdoodle,Macaron,Oatmeal raisin,Chocolate chip,Oreo
+car models|Corvette,Model 3,Mustang,Civic,Camry
+motorcycle brands|Triumph,Ducati,Kawasaki,Yamaha,Harley-Davidson
+airports;famous airports|Schiphol,Changi,Dubai International,Heathrow,JFK
+Great Lakes|Ontario,Erie,Huron,Michigan,Superior
+seas;famous seas|Baltic Sea,Adriatic Sea,Caribbean Sea,Red Sea,Mediterranean Sea
+mountain ranges|Atlas,Urals,Andes,Alps,Himalayas
+waterfalls;famous waterfalls|Kaieteur Falls,Angel Falls,Iguazu Falls,Victoria Falls,Niagara Falls
+Asian countries;countries in Asia|Bhutan,Uzbekistan,Vietnam,Japan,China
+European countries;countries in Europe|Slovenia,Moldova,Portugal,Germany,France
+island countries;island nations|Tuvalu,Mauritius,Cuba,Philippines,Japan
+landlocked countries|Liechtenstein,Lesotho,Bolivia,Switzerland,Austria
+birthstones|Peridot,Garnet,Opal,Amethyst,Diamond
+Roman gods;gods of Roman mythology|Vulcan,Mercury,Neptune,Mars,Jupiter
+classic novels;famous novels|Wuthering Heights,Jane Eyre,Moby Dick,Pride and Prejudice,The Great Gatsby
+Hunger Games characters|Effie,Haymitch,Peeta,Gale,Katniss
+dystopian novels;dystopian books|We,The Giver,Fahrenheit 451,Brave New World,1984
+video game franchises;game series|Halo,Metroid,Zelda,Pokemon,Mario
+Sonic characters|Amy Rose,Shadow,Knuckles,Tails,Sonic
+Smash Bros fighters;Super Smash Bros characters|Ice Climbers,Olimar,Kirby,Link,Mario`;
+function skParse(t){return t.split('\n').map(function(l){var a=l.split('|');return{al:a[0].split(';'),c:a[1].split(',')}})}
+var SKP=skParse(SKB),SKA=SKP.slice(SKP.length-60).concat(skParse(SKB2));SKP=SKP.concat(skParse(SKB2));
+var SKG=/^(term|word|name|thing|kind|place|item|common|popular|famous|list)$/;
+function skT(v){return v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim().split(' ').filter(function(w){return w&&!/^(a|an|the|of|in|to|that|are|for|and|is|on)$/.test(w)}).map(function(w){return w.replace(/ies$/,'y').replace(/(ch|sh|x)es$/,'$1').replace(/s$/,'')})}
+function skD(a,b){var d=[],i,j;for(i=0;i<=a.length;i++){d[i]=[i];for(j=1;j<=b.length;j++)d[i][j]=i?0:j}for(i=1;i<=a.length;i++)for(j=1;j<=b.length;j++){d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[a.length][b.length]}
+function skOk(v,al){var it=skT(v);if(!it.length||it.every(function(w){return SKG.test(w)}))return false;return al.some(function(a){var at=skT(a);return it.every(function(w){var tol=w.length<4?0:w.length<8?1:2;return at.some(function(x){return skD(w,x)<=tol})})})}
 register({id:'skillion',title:'Skillion',dept:'daily',emoji:'💎',c:['#1b1f3b','#eab308'],blurb:'Reverse trivia: see the answers, name the prompt.',how:'Each clue is a real answer to a hidden prompt, from rarest (gold) to most obvious (white). Name the prompt in 25 seconds. 7 prompts, worth 100, 100, 150, 150, 200, 200 and 300 points, times 2× (instant) down to 1× (buzzer). Wrong guesses only cost time. A perfect day is 2,400.',
-mount:function(el){var sv=S.get('skl',{best:0,d:null}),BASE=[100,100,150,150,200,200,300],SHOW=[[0,1,2,3,4],[0,1,2,3,4],[0,1,2,3],[0,1,2,3],[1,2,3],[1,2,3],[0,4]],TIER=[['One in a Skillion','#eab308','#1b1f3b'],['Deep Powder','#7c3aed','#fff'],['Rare','#dc2626','#fff'],['Ski Schooler','#2563eb','#fff'],['Bunny Hill','#fff','#1b1f3b']],perm=shuf(SKP,rng(seed('skillion-arc')));
+mount:function(el){var sv=S.get('skl',{best:0,d:null}),BASE=[100,100,150,150,200,200,300],SHOW=[[0,1,2,3,4],[0,1,2,3,4],[0,1,2,3],[0,1,2,3],[1,2,3],[1,2,3],[0,4]],TIER=[['One in a Skillion','#eab308','#1b1f3b'],['Deep Powder','#7c3aed','#fff'],['Rare','#dc2626','#fff'],['Ski Schooler','#2563eb','#fff'],['Bunny Hill','#fff','#1b1f3b']],perm=shuf(SKA,rng(seed('skillion-arc2')));
 function tot(g){return g.res.reduce(function(a,b){return a+b},0)}
 function menu(){stopTimer();var t=today(),d=sv.d&&sv.d.date===t?sv.d:null,done=d&&d.res.length>=7;el.innerHTML='<div class="card"><b style="margin:0">Today’s Skillion</b><p class="mut">'+(done?'Done! You scored <b>'+tot(d)+'</b> / 2400':d?'In progress: '+d.res.length+'/7':'7 prompts, 25 seconds each.')+'</p><button class="p" id="go">'+(done?'See results':d?'Continue':'Play today')+'</button></div><p class="mut">Best: '+sv.best+'</p>';
 $('#go').onclick=function(){if(!sv.d||sv.d.date!==today()){sv.d={date:today(),res:[],t0:0};S.set('skl',sv)}play(shuf(SKP,rng(seed('skillion:'+sv.d.date))).slice(0,7),0,sv.d)};
-addArc(el,'sk',15,function(k){play(perm.slice((k-1)*7,k*7),k,{res:[],t0:0})},menu,'Skillion archive')}
+addArc(el,'sk2',Math.floor(SKA.length/7),function(k){play(perm.slice((k-1)*7,k*7),k,{res:[],t0:0})},menu,'Skillion archive')}
 function clues(p,list){return list.map(function(j){var t=TIER[j];return'<div style="background:'+t[1]+';color:'+t[2]+';border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:6px 0;display:flex;justify-content:space-between;align-items:center;gap:8px"><b style="margin:0">'+p.c[j]+'</b><span style="font-size:12px">'+t[0]+'</span></div>'}).join('')}
 function play(qs,k,g){var i=g.res.length;if(i>=7)return end(qs,k,g);var p=qs[i],done=false;if(!g.t0){g.t0=Date.now();if(!k)S.set('skl',sv)}var left=Math.max(0,25-(Date.now()-g.t0)/1000);
-el.innerHTML='<div class="mut" style="display:flex;justify-content:space-between"><span>Run '+(i+1)+'/7'+(k?' · #'+k:'')+' · '+BASE[i]+' pts</span><span>Score <b>'+tot(g)+'</b></span></div><div class="bar" style="margin:8px 0"><i id="tb"></i></div>'+clues(p,SHOW[i])+'<p><input id="gi" autocomplete="off" autocorrect="off" placeholder="Name the prompt" aria-label="Name the prompt"></p><button class="p" id="gs">Guess</button> <span class="mut" id="msg" role="status"></span>';
-function finish(pts){if(done)return;done=true;stopTimer();g.res.push(pts);g.t0=0;if(!k)S.set('skl',sv);sfx(pts?'ding':'lose');el.innerHTML='<div class="card pop" style="text-align:center"><p class="mut">'+(pts?'You got it':'Time’s up. The prompt was')+'</p><div class="big">'+p.al[0]+'</div><p>+'+pts+' points</p></div>'+clues(p,[0,1,2,3,4])+'<p><button class="p" id="nx">'+(i>=6?'See results':'Next run')+'</button></p>';$('#nx').onclick=function(){play(qs,k,g)}}
-function go(){if(done)return;var v=$('#gi').value;if(!v.trim())return;var f=1-(Date.now()-g.t0)/25000;if(f<=0)return finish(0);if(skOk(v,p.al))return finish(Math.round(BASE[i]*(1+f)));sfx('eh');$('#msg').textContent='Not quite, keep going';$('#gi').select()}
-$('#gs').onclick=go;$('#gi').onkeydown=function(e){if(e.key==='Enter')go()};$('#gi').focus();
+el.innerHTML='<div class="mut" style="display:flex;justify-content:space-between"><span>Run '+(i+1)+'/7'+(k?' · #'+k:'')+' · '+BASE[i]+' pts</span><span>Score <b>'+tot(g)+'</b></span></div><div class="bar" style="margin:8px 0"><i id="tb"></i></div>'+clues(p,SHOW[i])+'<p><input id="gi" autocomplete="off" autocorrect="off" placeholder="Name the prompt" aria-label="Name the prompt"></p><button class="p" id="gs">Guess</button> <button class="s" id="sk">Skip</button> <span class="mut" id="msg" role="status"></span>';
+function finish(pts){if(done)return;done=true;stopTimer();g.res.push(pts);g.t0=0;if(!k)S.set('skl',sv);sfx(pts?'ding':'lose');el.innerHTML='<div class="card pop" style="text-align:center"><p class="mut">'+(pts?'You got it':'The prompt was')+'</p><div class="big">'+p.al[0]+'</div><p>+'+pts+' points</p></div>'+clues(p,[0,1,2,3,4])+'<p><button class="p" id="nx">'+(i>=6?'See results':'Next run')+'</button></p>';$('#nx').onclick=function(){play(qs,k,g)}}
+function go(){if(done)return;var v=$('#gi').value;if(!v.trim())return;var e=(Date.now()-g.t0)/1000,f=e>=25?0:e<=4.5?1:1-(e-4.5)/20.5;if(f<=0)return finish(0);if(skOk(v,p.al))return finish(Math.round(BASE[i]*(1+f)));sfx('eh');$('#msg').textContent='Not quite, keep going';$('#gi').select()}
+$('#gs').onclick=go;$('#sk').onclick=function(){finish(0)};$('#gi').onkeydown=function(e){if(e.key==='Enter')go()};$('#gi').focus();
 if(left<=0)return finish(0);startTimer(left,function(fr){var b=$('#tb');if(b)b.style.width=(fr*left/25*100)+'%'},function(){finish(0)})}
 function end(qs,k,g){var sc=tot(g);if(!g.paid){g.paid=true;P.xp+=Math.round(sc/(k?100:40));saveP();if(!k){if(sc>sv.best)sv.best=sc;S.set('skl',sv)}sfx('win')}
 el.innerHTML='<div class="card pop" style="text-align:center"><p class="mut">'+(k?'Archive #'+k:'Today’s Skillion')+'</p><div class="big">'+sc+' / 2400</div></div>'+qs.map(function(p,i){return'<div class="card" style="margin:6px 0;padding:8px 12px">'+p.al[0]+' <b style="float:right;margin:0">'+g.res[i]+'</b></div>'}).join('')+'<p><button class="s" id="bk">Back</button></p>';$('#bk').onclick=menu}
 menu()}});
 // Name All 196 Countries. "Name=alias=alias;" per continent
-var NACDB=[['Africa','Algeria;Angola;Benin;Botswana;Burkina Faso;Burundi;Cabo Verde=Cape Verde;Cameroon;Central African Republic=CAR;Chad;Comoros;Côte d’Ivoire=Ivory Coast;Democratic Republic of the Congo=DRC=DR Congo;Djibouti;Egypt;Equatorial Guinea;Eritrea;Eswatini=Swaziland;Ethiopia;Gabon;Gambia=The Gambia;Ghana;Guinea;Guinea-Bissau;Kenya;Lesotho;Liberia;Libya;Madagascar;Malawi;Mali;Mauritania;Mauritius;Morocco;Mozambique;Namibia;Niger;Nigeria;Republic of the Congo=Congo;Rwanda;São Tomé and Príncipe;Senegal;Seychelles;Sierra Leone;Somalia;South Africa;South Sudan;Sudan;Tanzania;Togo;Tunisia;Uganda;Zambia;Zimbabwe'],
+var NACDB=[['Africa','Algeria;Angola;Benin;Botswana;Burkina Faso;Burundi;Cabo Verde=Cape Verde;Cameroon;Central African Republic=CAR;Chad;Comoros;Côte d’Ivoire=Ivory Coast;Democratic Republic of the Congo=DRC=DR Congo;Djibouti;Egypt;Equatorial Guinea;Eritrea;Eswatini=Swaziland;Ethiopia;Gabon;Gambia=The Gambia;Ghana;Guinea;Guinea-Bissau;Kenya;Lesotho;Liberia;Libya;Madagascar;Malawi;Mali;Mauritania;Mauritius;Morocco;Mozambique;Namibia;Niger;Nigeria;Republic of the Congo=Congo;Rwanda;São Tomé and Príncipe=São Tomé;Senegal;Seychelles;Sierra Leone;Somalia;South Africa;South Sudan;Sudan;Tanzania;Togo;Tunisia;Uganda;Zambia;Zimbabwe'],
 ['Asia','Afghanistan;Armenia;Azerbaijan;Bahrain;Bangladesh;Bhutan;Brunei;Cambodia;China=PRC;Georgia;India;Indonesia;Iran;Iraq;Israel;Japan;Jordan;Kazakhstan;Kuwait;Kyrgyzstan;Laos;Lebanon;Malaysia;Maldives;Mongolia;Myanmar=Burma;Nepal;North Korea=DPRK;Oman;Pakistan;Philippines;Qatar;Saudi Arabia=KSA;Singapore;South Korea=ROK;Sri Lanka;Syria;Taiwan=ROC;Tajikistan;Thailand;Timor-Leste=East Timor;Turkey=Türkiye;Turkmenistan;United Arab Emirates=UAE;Uzbekistan;Vietnam;Yemen'],
 ['Europe','Albania;Andorra;Austria;Belarus;Belgium;Bosnia and Herzegovina=Bosnia;Bulgaria;Croatia;Cyprus;Czechia=Czech Republic;Denmark;Estonia;Finland;France;Germany;Greece;Hungary;Iceland;Ireland;Italy;Kosovo;Latvia;Liechtenstein;Lithuania;Luxembourg;Malta;Moldova;Monaco;Montenegro;Netherlands=Holland;North Macedonia=FYROM=Macedonia;Norway;Poland;Portugal;Romania;Russia;San Marino;Serbia;Slovakia;Slovenia;Spain;Sweden;Switzerland;Ukraine;United Kingdom=UK;Vatican City=Vatican=Holy See'],
-['North America','Antigua and Barbuda;Bahamas=The Bahamas;Barbados;Belize;Canada;Costa Rica;Cuba;Dominica;Dominican Republic=DR;El Salvador;Grenada;Guatemala;Haiti;Honduras;Jamaica;Mexico;Nicaragua;Panama;Saint Kitts and Nevis;Saint Lucia;Saint Vincent and the Grenadines;Trinidad and Tobago;United States=USA=United States of America'],
-['South America','Argentina;Bolivia;Brazil;Chile;Colombia;Ecuador;Guyana;Paraguay;Peru;Suriname;Uruguay;Venezuela'],
-['Oceania','Australia;Federated States of Micronesia=FAM=Micronesia;Fiji;Kiribati;Marshall Islands;Nauru;New Zealand=NZ;Palau;Papua New Guinea=PNG;Samoa;Solomon Islands;Tonga;Tuvalu;Vanuatu']];
+['North America','Antigua and Barbuda=Antigua;Bahamas=The Bahamas;Barbados;Belize;Canada;Costa Rica;Cuba;Dominica;Dominican Republic=DR;El Salvador;Grenada;Guatemala;Haiti;Honduras;Jamaica;Mexico;Nicaragua;Panama;Saint Kitts and Nevis=Saint Kitts;Saint Lucia;Saint Vincent and the Grenadines=Saint Vincent;Trinidad and Tobago=Trinidad;United States=USA=United States of America'],
+['South America','Argentina;Bolivia;Brazil;Chile;Colombia=Columbia;Ecuador;Guyana;Paraguay;Peru;Suriname;Uruguay;Venezuela'],
+['Oceania','Australia;Micronesia=Federated States of Micronesia=FSM=FAM;Fiji;Kiribati;Marshall Islands;Nauru;New Zealand=NZ;Palau;Papua New Guinea=PNG;Samoa;Solomon Islands;Tonga;Tuvalu;Vanuatu']];
 function nacN(v){return String(v).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/\bst\b\.?/g,'saint').replace(/[^a-z]/g,'')}
 var NAC=[],NACMAP={};NACDB.forEach(function(g,ci){g[1].split(';').forEach(function(s){var a=s.split('='),i=NAC.length;NAC.push({n:a[0],c:ci});a.forEach(function(x){NACMAP[nacN(x)]=i})})});
 // wildcard rules, kept apart so they only ever match their own country
 var NACWILD=[['Kazakhstan',/^(kaz|khaz)[a-z]*stan$/],['Kyrgyzstan',/^(kyrg|kirg)[a-z]*stan$/],['Liechtenstein',/^l[eichtn]*(ch|hc)[eichtn]*st[ei]+n$/],['Vanuatu',/^van[au]+tu$/],['Tajikistan',/^taj[a-z]*stan$/],['Uzbekistan',/^uzb[a-z]*stan$/]];
-function nacFind(v){var n=nacN(v);if(!n)return-1;if(NACMAP.hasOwnProperty(n))return NACMAP[n];for(var k=0;k<NACWILD.length;k++)if(NACWILD[k][1].test(n))return NACMAP[nacN(NACWILD[k][0])];return-1}
+var NACAE={};Object.keys(NACMAP).forEach(function(k){NACAE[k.replace(/e/g,'a')]=NACMAP[k]});
+function nacFind(v){var n=nacN(v);if(!n)return-1;if(NACMAP.hasOwnProperty(n))return NACMAP[n];var ae=n.replace(/e/g,'a');if(NACAE.hasOwnProperty(ae))return NACAE[ae];for(var k=0;k<NACWILD.length;k++)if(NACWILD[k][1].test(n))return NACMAP[nacN(NACWILD[k][0])];return-1}
 register({id:'name196',title:'Name All 196 Countries',dept:'daily',emoji:'🗺️',c:['#0f766e','#2b8cff'],blurb:'Geography quiz: every country from memory in 15 minutes. No map.',how:'Press Start and type. Answers count as soon as they are spelled, no Enter needed. A name that begins a longer one (Niger, Dominica, UK) counts straight away too; then type the longer one in full. 193 UN members plus Kosovo, Taiwan and Vatican City; Palestine is not in this list convention.',
 mount:function(el){var LIM=900000,main=$('#main'),godOK=false,tick=0,wait=0,got={},G=null,show=true;
 var R=S.get('nac:rec',{best:0,fast:0,games:0,cont:[0,0,0,0,0,0],ach:{}}),TOT=NACDB.map(function(g){return g[1].split(';').length});
@@ -2135,7 +2437,7 @@ function resume(){if(G.over)return;G.on=true;G.end=Date.now()+G.left;G.since=Dat
 function pause(){if(G.on){G.left=left();if(G.practice)G.spent=used();G.on=false}halt();$('#in').disabled=true;$('#in').value='';$('#ov').style.display='block';$('#pa').textContent='Resume';draw();save()}
 function add(i){got[i]=1;fill(i);sfx('ding');say('✓ '+NAC[i].n);draw();if(n()===196)finish();else save()}
 function check(now){clearTimeout(wait);if(!G.on||G.over)return;if(!G.practice&&left()<=0)return finish();var inp=$('#in'),v=nacN(inp.value),i=nacFind(v);if(i<0)return;
-if(got[i]){if(now){inp.value='';say('Already found: '+NAC[i].n)}return}
+if(got[i]){if(now)say('Already answered: '+NAC[i].n);return}
 function take(){inp.value='';add(i);if(!G.over)inp.focus()}
 take()}
 function finish(){if(G.over)return;var time=used(),sc=n();G.left=left();G.over=true;G.on=false;halt();S.set('nac:run',null);
